@@ -69,3 +69,11 @@ Karl 11. juuni
 Täna alustasin kohe hommikul autode loogika ehitamist ning sain lõpuks nad juba õigesti tööle, vaja on ainult natukene sujuvamaks muuta nende peatumised ja startimised. Lisaks tegin anna teed märgi, mis tundub ka täitsa töötavat praegu on võimalik testtasemes võtta nuppude valikust anna teed märk ning panna see vabalt valitud kohta, kus ta ka funktsionaalselt töötama hakkab. Mõningaid erroreid esinas ka, kuid ei midagi kontimurdvat, seega võib tänase päeva edukaks lugeda.
 
 Homme on plaan ühendada minu tehtud waypointide loogika Rico tehtud omaga, et mõlemast paremad küljed kasutusele võtta ning siis panna autod õigesti tööle. Loodetavasti on selle nädala lõpuks meil leveli enda funktsionaalsused olemas ja saame täiesti töötava testtaseme põhjal ka ülejäänud tasemed luua.
+
+Rene 11.juuni
+
+Kolmas päev. Esimese asjana ühendasin sisselogimise andmebaasiga. Registreerides andmed lähevad andmebaasi(nimi, email, parool ja timestamp). Sisse logides tõmbab script andmed sheetist ning võrdleb Unity-is sisestatud väärtusega(nimi ja parool). Edasi üritasin lisada krüpteeringut, aga pärast pikka proovimist sain aru, et see täna välja ei tule. Tegin valmis ka pinnapealse kasutaja andmete stseeni. 
+
+Homme tegelen kasutaja andmete kuvamise ja profiili stseeni loomisega.
+
+
