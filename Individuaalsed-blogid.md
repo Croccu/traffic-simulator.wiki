@@ -80,4 +80,12 @@ Homme tegelen kasutaja andmete kuvamise ja profiili stseeni loomisega.
 
 Hommik algas taas kiirelt. Alustasin kohe eile pooleli jäänud funktsiooniga. Värske peaga oli progress parem kui eile päeva lõpus. Sain hommikul teed paremini clippima ja seda ka scene views, mitte ainult play modes, mis aitab kõvasti kaasa visuaalselt levelite loomisele. Peale lõunat sai asja veel paremini jooksma. Jõudsin ka jälile probleemile, miks starting point töötas ilusti, aga end point lõikas varem ära. Peale spacingu muutmist, hakkas see teine pool ka tööle. Tehes unityga rohkem tööd, avastad, et tihtipeale võib probleemide lahendus olla kinni väikestes asjades, mille peale ei oska mõelda. Peale seda proovisin täiendada uue scriptiga nii, et saaks teed ristmikega 90 kraadiga suunata. Proovisin ka erinevaid liiklusolukordi luua, et testida, kas kõik töötab ootuspäraselt. Järgmiseks sammuks proovisin saada splined tee assetitega automaatselt scalema, et kõik oleks ilusti ühesuurused, aga see läks katki ja jäi hetkel pooleli ehk pean silma järgi paika panema. Kõik lõppes sellega, et githubis maini pushides tekkis conflict ja pidime rollbackima väga suure koguse tööst. Salvestasin ka scripitd eraldi enda arvutisse ja loodan, et peale seda kui rollbackiga conflict lahendatud saan uue branchiga ainult scriptid maini commitida ja siis sealt uue branchi teha, et edasi proovida leveleid luua. Unityga tegeledes, tundub, et github valmistab rohkem peavalu ehk tuleb olla väga hoolas, et ei kattuks teiste rühmakaaslasetga erinevate scenede nimed, scriptid jne. Homne plaan ongi scriptid uuesti tööle saada, et saaks proovida hakata suuremaid ja kompleksemaid tasemeid looma.
 
+**Marcus 11.juuni**
+
+Kolmas päev, täna keskendusin mängu lehekülgede vaadete loomisele ja sain valmis mitu vaadet: avalehe, menüü, registreerimislehe, sisselogimislehe ning edetabeli vaate. Kuigi navigeerimist nende vahel veel ei lisanud, on hea näha, et visuaalne struktuur hakkab paika loksuma ja vaated on olemas.
+
+Päeva keerulisemaks osaks osutusid GitHubi probleemid, Unity hakkas pidevalt looma uusi .meta faile, mis ajasid branchi sassi ja ei lasknud mul tehtud muudatusi oma branchi ära pushida. Pidin mitu korda muudatusi tagasi kerima ja lõpuks kogu projekti uuesti kloonima, et töö üldse jätkuda saaks. See võttis küll palju aega ja energiat, aga õpetas paremini mõistma, kuidas selliseid olukordi tulevikus kiiremini lahendada.
+
+Kokkuvõttes oli päev produktiivsem kui eile, kuid kergete mõõnadega, aga siiski produktiivne. Homme on plaanis jätkata lehekülgede vaadete arendamisega.
+
 
