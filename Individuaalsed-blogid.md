@@ -44,7 +44,7 @@ Tänane päev oli üsna frustreeriv selle tõttu, et iga liigutus autode loogika
 
 Homme on mul plaan jätkata autodele loogika ehitamist, mis paneks nad hoogu maha võtma, teisele autole liiga lähedale jõudes või koguni peatuma ja siis ka hiljem edasi jälle sõitma.
 
-Rene 10. juuni
+**Rene 10. juuni**
 
 Teine päev, asi edeneb. Tulin kell 9 kooli. Tegin 5 tundi andmebaasi asja, kuni sain aru, et GameFuse ei lähe tööle. Tegin pivoti ja läksin lihtsama lahenduse peale. Võtsin ette ja tegin Google Sheetsist pinnapealse andmebaasi, mille ühendasin Unity-ga ära. Nüüd kasutajat registreerides jõuavad andmed Google Sheeti tabelisse. Pärast seda tegin valmis ka nupud, mida saab kasutada, et UI paremini välja näeks.
 
