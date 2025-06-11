@@ -76,4 +76,8 @@ Kolmas päev. Esimese asjana ühendasin sisselogimise andmebaasiga. Registreerid
 
 Homme tegelen kasutaja andmete kuvamise ja profiili stseeni loomisega.
 
+**Jan 11. juuni**
+
+Hommik algas taas kiirelt. Alustasin kohe eile pooleli jäänud funktsiooniga. Värske peaga oli progress parem kui eile päeva lõpus. Sain hommikul teed paremini clippima ja seda ka scene views, mitte ainult play modes, mis aitab kõvasti kaasa visuaalselt levelite loomisele. Peale lõunat sai asja veel paremini jooksma. Jõudsin ka jälile probleemile, miks starting point töötas ilusti, aga end point lõikas varem ära. Peale spacingu muutmist, hakkas see teine pool ka tööle. Tehes unityga rohkem tööd, avastad, et tihtipeale võib probleemide lahendus olla kinni väikestes asjades, mille peale ei oska mõelda. Peale seda proovisin täiendada uue scriptiga nii, et saaks teed ristmikega 90 kraadiga suunata. Proovisin ka erinevaid liiklusolukordi luua, et testida, kas kõik töötab ootuspäraselt. Järgmiseks sammuks proovisin saada splined tee assetitega automaatselt scalema, et kõik oleks ilusti ühesuurused, aga see läks katki ja jäi hetkel pooleli ehk pean silma järgi paika panema. Kõik lõppes sellega, et githubis maini pushides tekkis conflict ja pidime rollbackima väga suure koguse tööst. Salvestasin ka scripitd eraldi enda arvutisse ja loodan, et peale seda kui rollbackiga conflict lahendatud saan uue branchiga ainult scriptid maini commitida ja siis sealt uue branchi teha, et edasi proovida leveleid luua. Unityga tegeledes, tundub, et github valmistab rohkem peavalu ehk tuleb olla väga hoolas, et ei kattuks teiste rühmakaaslasetga erinevate scenede nimed, scriptid jne. Homne plaan ongi scriptid uuesti tööle saada, et saaks proovida hakata suuremaid ja kompleksemaid tasemeid looma.
+
 
