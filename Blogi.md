@@ -183,3 +183,5 @@ Selle nädala loengus keskendusime jällegi LoFi ja HiFi kasutajaliidese protot�
 ### **Järgmise nädala plaan**
 
 Plaan on näidata meie tehtud tööd ja saada sellele tagasisidet.
+
+lalalaal
