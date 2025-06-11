@@ -1,6 +1,6 @@
 Arendusperioodi individuaalsed blogid 09.06-20.06
 
-Karl 9. juuni
+**Karl 9. juuni**
 
 Esimene arendusperioodi päev 9. juunil algas rahulikult sissejuhatava tunniga, kus selgitati, mis järgmise kahe nädala jooksul saama hakkab. Peale tundi küsisime Jaagupi käest veidike nõu ning siis asusime tööle.
 
@@ -8,7 +8,7 @@ Mina tegin algust meie mängu waypointide ehk autode liikumisradade uuendamisega
 
 Homme plaanin ilmselt waypointidega jätkata ja võibolla vajadusel lisada paar punkti juurde, et oleks võimalik keerulisemaid kurve nendega teha. Samuti peame tiimiga ära otsustama, kuidas lahendame sõiduteede tegemise oma mängus, et saaks waypointe vastavalt siis uuendada.
 
-JAN 9. juuni
+**Jan 9. juuni**
 
 "puhkus" läbi ja taas tegutsema. Algus saime koolis sissejuhatava loengu, kuidas midagi toimub ja mis meid ees ootamas on. Peale sissejuhatavat tundi oli ka scrumi tutvustus. Meil oli juba varasemalt projekti etappidega seoses Trello board tehtud, mida otsustame edasi kasutada.
 
@@ -16,7 +16,7 @@ Küsisime Jaagupilt nõu, et kuidas tema soovitab läheneda teede loomisele. Ole
 
 Homne plaan on splines-e edasi kasutada ja proovida tase või mitu valmis saada, et näha kas see on pädev viis edasi liikumiseks. Hetkel on veel probleemiks tee visuaalne pool, kellegi meist pole photoshopiga või muu sarnase programmiga kogemust ja samuti on need enamus tasulised.
 
-RICO 9. juuni
+**Rico 9. juuni**
 
 Arendusperioodi esimene nädal hakkas meil planeerimise ja stand-upiga, kus vaatasime kuhu olime juba jõudnud, mis meil mängu korralikuks lansseerimiseks funktsionaalsuse poolt veel vaja on. Lisaks sellele korraldame ümber kogu oma mängus toimivad teed ning kuidas need töötavad. Kui oma esimeses iteratsioonis kasutasime tilepalette-i, siis nüüd kavatseme teha kõik ümber töötavate splinedega (mida oleks hiljem mugav kaardi peale justkui joonistada)
 
@@ -24,7 +24,7 @@ Samal ajal kui teised tiimi liikmed proovisid kätt, kuidas Bezieri ja Spline-de
 
 Homseks kavaks jääbki uute lahenduste integreerimine meie projekti ning veendumine et kõik töötab nii nagu ta peaks.
 
-Rene 9. juuni
+**Rene 9. juuni**
 
 Suvepuhkus jäeti pooleli, kooli tagasi. Alguses oli sissejuhataval loengul, kus selgitati, kuidas õppetöö toimub ja mida edaspidi oodata. Pärast seda toimus ka Scrum'i tutvustav tund. Meil oli juba varem projekti etappide jaoks loodud Trello tahvel, mille kasutamist otsustasime jätkata.
 
@@ -32,11 +32,11 @@ Ise ma tegelesin andmebaasi Unity-ga ühendamisega. Hetkel on asi veel segane. U
 
 Homme üritan tekitada ühendust mängu ja andmebaasiga.
 
-Marcus 9. juuni
+**Marcus 9. juuni**
 
 Esimene päev arendust, rohkem sisseelamis päev, esimeseks plaaniks olla uurida meie mängu tasemete kujutamis võimalusi. Tegelesin Unitys teede (road) süsteemi kuvamisega 2D vaates. Leidsin internetist sobiva lahenduse, mis kasutab Bezier kõveraid koos matemaatilise loogikaga teede genereerimiseks. Proovisin selle lahenduse põhjal teed joonistada ja mõista, kuidas spline’id töötavad. Lahendus tundus alguses keeruline, sest sisaldas palju matemaatikat ja uut loogikat, mida polnud varem kasutanud. Siiski oli huvitav näha, kuidas graafiline tulemus tekib läbi kontrollpunktide muutmise läbi. Pidin mõtlema teistmoodi kui tavalises objektipõhises arenduses, seekord tuli rohkem arvestada, et tee (road) oleks piisavalt sujuv. See kogemus kinnitas, et 2D teede visualiseerimine Unitys nõuab arusaamist geomeetriast ja Bezier kõverate matemaatikast. Õppisin, kuidas kontrollpunktide ja tangendi pikkuste muutmine mõjutab tee kuju ning kuidas neid saab skriptipõhiselt juhtida. Edaspidi oskan paremini hinnata spline-põhiste süsteemide tööpõhimõtteid ja neid oma projektides kasutada. Sain juurde enesekindlust uue, tehniliselt keerukama lahenduse integreerimisel. Mõistsin ka, kui oluline on varuda aega, et selliseid süsteeme põhjalikult katsetada ja mõista enne nende täielikku integreerimist meie projekti. Homseks plaaniks oleks anda üle roadi süsteemi osa teistele, ja ise tegeleda edasi lehekülgede loomisega.
 
-Karl 10. juuni
+**Karl 10. juuni**
 
 Hommikusel koosolekul arutasime läbi, mida täna tegema peaks ning jagasime tööd ära. Mina jätkasin waypointidega tegelemist ning proovisin ka autodele teha sellist loogikat, et nad omavahel kokku ei põrgaks ja läbi laseks üksteist ristmikutel. Viimane neist aga oli palju raskem teha kui alguses kõlada võib. Lõpuks ma autode loogikat päris tööle ei saanudki, kuid sain tehtud meie mängule õpetustaseme ristmiku koos waypointidega, millel autod igas suunas sõidavad.
 
@@ -50,27 +50,27 @@ Teine päev, asi edeneb. Tulin kell 9 kooli. Tegin 5 tundi andmebaasi asja, kuni
 
 Homme üritan krüpteerida kasutaja parool registreerimisel ning ühendada sisse logimise stseen andmebaasiga.
 
-Marcus 10. juuni
+**Marcus 10. juuni**
 
 Päev number kaks, alustasin mängu lehtekülgede loomisega, kus esimese sammuna keskendusin nupu kujundamisele. Mul oli Figmas juba olemas idee, milline see nupp võiks välja näha, kuid selle Photoshopis teostamine osutus keeruliseks ja aeganõudvaks. Tööriistade rohkus ja detailne töö stiilidega võtsid rohkem aega, kui olin planeerinud. Kuigi lõpuks sain tulemuse, millega enam-vähem rahule jäin, ei jäänud mul rohkem aega täna, et luua esimene lehekülg valmis. See kogemus pani mind mõistma, kui oluline on valida ülesandele sobiv tööriist ning kui kriitiline on osata seda tööriista kasutada. Kui pole varem mõnda tarkvara kasutanud, võib isegi hea idee teostamine muutuda aeglaseks ja frustreerivaks. Samas on ka see osa õppimisest, uue vahendi tundma õppimine võtabki aega ja vajab harjutamist. Täna ei jõudnud ma kõike, mida lootsin teha. Lõpuks ei tasu olla kurb, kui kõik ei saa ühe päevaga valmis. Homme on uus päev, kus saab jätkata juba targemana ja edukamalt.
 
-JAN 10. juuni
+**Jan 10. juuni**
 
 Uus päev uue hooga. Peale hommikust koosolekut jäi mulle esimese asjana tegeleda ristmikega, kuidas teha neid paremaks. Kõigepealt otsisin veidi internetis ringi, kas olemasolevaid spline saab kuidagi paremini ristmikeks genereerida. Teed on nendega juba üpris hea joonistada, aga teised liiklusolukorrad veidi keerulisemad. Vahepeal võtsime vastu otsuse, et teeme ristmikud assetina ja teed jätkame samamoodi edasi. See muutis veidi mu tänast plaani. Uueks eesmärgiks oli uurida, kas ja kuidas saab spline kohe assetitega ühendada, et ei peaks manuaalselt piksel piksli haaval teid omavahel sobitama. Pärast pikka pusimist sain esialgse versiooni tööle. See vajab aga kõvasti mudimist, sest see jääb vahepeal veidi viltu ja laiused peab klappima saama. Tänase päeva suurimaks probleemiks jäi kahe endpointiga sidumine. Starting anchor point töötas ilusti, aga end anchor pointil jäi vahe sisse. Homme on plaan jätkata teede sidumisega ja see paremini töötama saada, hetkel seob see ainult siis, kui play vajutada game views.
 
-RICO 10. juuni
+**Rico 10. juuni**
 
 Teisipäev kulus suuresti mingite probleemide lahendamisele. Päeva alguses panin arvutile peale photoshopi et eelnevalt välja toodud splinedele lisada visuaalne tee asset. Peale seda struktureerisin ning puhastasin meie projekti. Viskasin välja ebaolulised koodi osad mis nüüdseks ei leia kasutust enam ning ühtlasi mingid pildid, materjalid etc. Lisaks nendele hakkasin kombineerima erinevaid waypointi töötamise loogikaid ning tegin algust kolmanda iteratsiooniga waypointide ja pathfindiguga. Nende idee on kombineerida originaalseid punktidega waypointe kui ka teiste välja mõeldud spline waypointe, et oleks mugavam segmenteerida teed ning et oleks võimalik koostada need kaardid nii et igat individuaalsed sõidurada ei pea ette mõtlema.
 
 Küll aga eilse koodimise käigus esines hulga probleeme. Mingist hetkest ei olnud võimalik mul enam Unity Engines scene'i salvestada ning Engine hakkas mingeid erroreid loopima. Probleemi diagoosides ei saanud küll väga palju targemaks ning lõpuks lasin endal arvutist kõik kuni Unity Hubist ja Enginest kuni lokaalsete failidena arvutist maha, vaatasin mingid Unity settingud üle ja see tundus esialgu ära lahendama need probleemid. Jääb vaid loota et homne päev on parem ning probleeme vähem.
 
-Karl 11. juuni
+**Karl 11. juuni**
 
 Täna alustasin kohe hommikul autode loogika ehitamist ning sain lõpuks nad juba õigesti tööle, vaja on ainult natukene sujuvamaks muuta nende peatumised ja startimised. Lisaks tegin anna teed märgi, mis tundub ka täitsa töötavat praegu on võimalik testtasemes võtta nuppude valikust anna teed märk ning panna see vabalt valitud kohta, kus ta ka funktsionaalselt töötama hakkab. Mõningaid erroreid esinas ka, kuid ei midagi kontimurdvat, seega võib tänase päeva edukaks lugeda.
 
 Homme on plaan ühendada minu tehtud waypointide loogika Rico tehtud omaga, et mõlemast paremad küljed kasutusele võtta ning siis panna autod õigesti tööle. Loodetavasti on selle nädala lõpuks meil leveli enda funktsionaalsused olemas ja saame täiesti töötava testtaseme põhjal ka ülejäänud tasemed luua.
 
-Rene 11.juuni
+**Rene 11.juuni**
 
 Kolmas päev. Esimese asjana ühendasin sisselogimise andmebaasiga. Registreerides andmed lähevad andmebaasi(nimi, email, parool ja timestamp). Sisse logides tõmbab script andmed sheetist ning võrdleb Unity-is sisestatud väärtusega(nimi ja parool). Edasi üritasin lisada krüpteeringut, aga pärast pikka proovimist sain aru, et see täna välja ei tule. Tegin valmis ka pinnapealse kasutaja andmete stseeni. 
 
