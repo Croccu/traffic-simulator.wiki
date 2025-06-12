@@ -95,3 +95,11 @@ Kolmas päev tegime veel ümber enda autode navigeerimise ja pathfindingu loogik
 Suur osa kulus ka nagu eelmine päev konfliktide resolutsioonile. Pidin rollbackima meie koodi päeva lõpus stabiilsele buildile ning sellega kaotasime paar asja ka aga midagi mis ei ole kiirel tagasi tehtav. Tundub et mida suuremaks läheb koodibaas/projekt, seda lihtsamini tekivad konfliktid ning üleüldiselt tänu .meta failidele saan pidevalt maadelda nende probleemidega. 
 
 Tahaksin homse päeva jooksul saada meile kokku töötava 'Tutorial' taseme erinevatest osadest, sealhulgas inkorporeerida autode navigeerimine, korrektsed spawnerid ja controllerid käima kõik saama.
+
+**Karl 12. juuni**
+
+Alustasime päeva jällegi kiire koosolekuga ja jagasime ära tänased ülesanded. Mina tegelesin taaskord waypointidega, sest Ricol tuli hea mõte kasutada nende omavaheliseks ühendamiseks hoopis anchorimise meetodit, mis ühendab nad nagu magnetid üksteisega. See säästab aega ja on lihtsam. Muidugi ei saanud ka ilma erroriteta, täna tekkis mul päeva lõpu poole githubi üles laadides konflikt main branchiga ja selle lahendamiseks kulus hea kolmveerand tunnikest. Lõpuks oli aga täna väga edukas päev sest nüüd peaksid waypointid ja teed olema üsna lõplikult valmis.
+
+Peamised asjad mida õppisin oli see, et Unitys ei saa väga teiste loodud scenedes ise muduatusi teha, sest see võib konflikte tekitada ja täna tekitas see neid korralikult. Samuti sain konfliktide lahendamise käigus GitHubiga suurteks sõpradeks ja saan sellest palju paremini aru.
+
+Homme on plaanis kohtuda kliendiga ja saada temalt tagasisidet. Ise proovin nüüd oma waypointe kasutada teiste tehtud levelite peal, et saada esimene funtksionaalne level omale.
