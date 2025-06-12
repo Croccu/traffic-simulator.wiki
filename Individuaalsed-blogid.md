@@ -88,4 +88,8 @@ Päeva keerulisemaks osaks osutusid GitHubi probleemid, Unity hakkas pidevalt lo
 
 Kokkuvõttes oli päev produktiivsem kui eile, kuid kergete mõõnadega, aga siiski produktiivne. Homme on plaanis jätkata lehekülgede vaadete arendamisega.
 
+**Rico 11.juuni**
 
+Kolmas päev tegime veel ümber enda autode navigeerimise ja pathfindingu loogikat ning mina isiklikult tegelesin veel erinevate loogikate testimisele. Suur osa kulus ka nagu eelmine päev konfliktide resolutsioonile. Pidin rollbackima meie koodi päeva lõpus stabiilsele buildile ning sellega kaotasime paar asja ka aga midagi mis ei ole kiirel tagasi tehtav. Tundub et mida suuremaks läheb koodibaas/projekt, seda lihtsamini tekivad konfliktid ning üleüldiselt tänu .meta failidele saan pidevalt maadelda nende probleemidega. 
+
+Tahaksin homse päeva jooksul saada meile kokku töötava 'Tutorial' taseme erinevatest osadest, sealhulgas inkorporeerida autode navigeerimine, korrektsed spawnerid ja controllerid käima kõik saama.
