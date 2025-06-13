@@ -144,3 +144,13 @@ Järgmisel nädalal võiks proovida valgusfoore luua ja neile mingi süsteem vä
 Täna tegin tööd mängu tasemetel. Lisasin juurde stseenidele restartimis loogika, tegin kaustadele puhastust ja lõin uued valgusfoori prefabid ja lihtsa valgusfoori tule muutmise loogika. Muu aeg tõrkusin Githubi ja Unity meta failide erroritega. Kliendiga kohtusime ka, ta soovib, et mängus oleks süsteem mõtlemine. Järgmine kohtumine on siis kui meil on töötavat mängu levelit talle näidata. Muidu oli juhendaja meiega rahul.
 
 Homme on laupäev, lähen maale muru niitma. Esmaspäeval tõenäoliselt tegelen tasemetega edasi.
+
+**Marcus 13. juuni**
+
+Esimese nädala viimane arenduspäev jagunes kaheks osaks. Päeva esimeses pooles keskendusin ühesuunalise tee spline loomisele meie 2D pealtvaates mängus. Kohandasin olemasolevat Bezier-põhist teede süsteemi nii, et see toetaks ainult ühesuunalist liiklust. See on oluline samm liiklusvoogude täpsemaks juhtimiseks ning loob tugeva aluse keerukamate ristmike ja liiklusskeemide arendamiseks edaspidi.
+
+Seejärel tegelesin sobivate sõidukite otsimisega, mida saaks tulevikus kasutada simulaatoris liikuvate elementidena. Fookuses olid visuaalselt sobivad ja optimeeritud 2D-autod, mis sobituksid pealtvaates mängustiiliga ning toetaksid liikumisloogika hilisemat integreerimist.
+
+Peale lõunapausi tegelesin mänguvaate UI-ga, kus kujundasin erinevaid nuppe ja paigutuselemente. Alustasin esmaste visandite ja funktsionaalsete vaadete kavandamisega, lähtudes lihtsusest, selgusest ja mängijale loogilisest kasutuskogemusest. UI arendus jääb aktiivseks fookuseks ka nädalavahetusel ning suure tõenäosusega jätkub uue nädala alguses, et viia lahendus kasutajasõbraliku lõpplahenduseni.
+
+Tänast päeva võib lugeda märgiliseks, kuna see oli kogu sprindi esimene probleemivaba päev minu jaoks, kõik sujus plaanipäraselt ja ilma tehniliste takistusteta. See annab kindlust, et projekt liigub õiges suunas (loodetavasti).
