@@ -128,4 +128,4 @@ Neljas päev pühendus nagu ikka jälle mingite probleemide lahendamisele. Päev
 Lisasin meie projekti stseenidele dünaamilised kaamerad ning kirjutasin ka sellele skripti. Nüüd on võimalus kõikiled stseenidel liigudata kaamerat ja sisse välja zoomida, nii hiirega kui klaviatiuuriga.
 Kuid peale seda sai lõbus osa otsa ning meil ühe branchi mergemisega tekkis selline konflikt mis tegi kogu projekti kasutuskõlbmatuks. Õppetund elust enesest ehk ärge tehke mitmekesi ühte stseeni. 
 
-Jääb vaid loota et homne päev on parem ning ei esine nii palju probleeme nagu varasematel päevadel. Homme on ka kliendikohtumine. Selleks ajaks võiks valmis olla viimaste visuaalidega tutorial tase ning ehk isegi veel midagi. 
+Jääb vaid loota et homne päev on parem ning ei esine nii palju probleeme nagu varasematel päevadel. Homme on ka kliendikohtumine. Selleks ajaks võiks valmis olla viimaste visuaalidega tutorial tase ning ehk isegi veel midagi. See on juba üldjoontes olemas, kuid tahab selgelt viimistlemist veel
