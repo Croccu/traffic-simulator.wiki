@@ -130,7 +130,7 @@ Kuid peale seda sai lõbus osa otsa ning meil ühe branchi mergemisega tekkis se
 
 Jääb vaid loota et homne päev on parem ning ei esine nii palju probleeme nagu varasematel päevadel. Homme on ka kliendikohtumine. Selleks ajaks võiks valmis olla viimaste visuaalidega tutorial tase ning ehk isegi veel midagi. See on juba üldjoontes olemas, kuid tahab selgelt viimistlemist veel
 
-**Karl 12. juuni**
+**Karl 13. juuni**
 
 Ongi reede käes ja projekt on korralikult edasi arenenud. Ise tegelesin ma täna taas waypointide uuendamisega nimelt panin külge nodesid, millega on visuaalselt lihtsam neid omavahel ühendada. Lisaks tegin võimaluse waypoint spline kasutada ainult kahe punktiga, nii saab sirgeid palju kiiremini ja lihtsamalt luua ning siis mitme punktiga spline sinna otsa kurvide jaoks ühendada. Veel tegelesin Marcuse loodud autode kujunduste integreerimisega mängu, lisasin neile kõik vajalikud komponendid ja scriptid.
 
