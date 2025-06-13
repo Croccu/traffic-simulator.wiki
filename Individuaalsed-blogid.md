@@ -137,3 +137,10 @@ Ongi reede käes ja projekt on korralikult edasi arenenud. Ise tegelesin ma tän
 Erroreid eriti ei olnudki huvitaval kombel, või olid need piisavalt väiksed, et ei vääri mainimist. Igatahes oli järjekordne edukas arenduspäev.
 
 Järgmisel nädalal võiks proovida valgusfoore luua ja neile mingi süsteem välja mõelda. See võib olla senimaani kõige keerukam asi meie projektis, sest praegu pole me isegi teoorias suutnud päris täpselt paika panna kuidas need võiksid mängus töötada. 
+
+
+**Rene 13. juuni**
+
+Täna tegin tööd mängu tasemetel. Lisasin juurde stseenidele restartimis loogika, tegin kaustadele puhastust ja lõin uued valgusfoori prefabid ja lihtsa valgusfoori tule muutmise loogika. Muu aeg tõrkusin Githubi ja Unity meta failide erroritega. Kliendiga kohtusime ka, ta soovib, et mängus oleks süsteem mõtlemine. Järgmine kohtumine on siis kui meil on töötavat mängu levelit talle näidata. Muidu oli juhendaja meiega rahul.
+
+Homme on laupäev, lähen maale muru niitma. Esmaspäeval tõenäoliselt tegelen tasemetega edasi.
