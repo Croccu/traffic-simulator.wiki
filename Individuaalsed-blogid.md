@@ -122,3 +122,10 @@ Peale lõunat asusin edasi looma mängule lehekülgi. See tähendas ka põhjalik
 Hetkel olen jõudnud punkti, kus rohkem lehekülgi ei saa luua, kuna puudub selgus, millised levelid mängu lõpuks tulevad. Järgmise sammuna tuleb nüüd katsetada, kas seniloodud teede süsteem võimaldab päris tasemete loomist ning milline oleks parim viis nendega edasi liikuda.
 
 
+**Rico 12. juuni**
+
+Neljas päev pühendus nagu ikka jälle mingite probleemide lahendamisele. Päeva esimeses pooles sain parandada Marcuse arvutit, kuna ta ei saanud enam oma arvutis uusi faile luua ning igal branchi vahetusel lõi ta arvuti meie reposse automaatselt sadasid tuhandeid faile, mis olid juba olemasolevate duplikaadid. Umbes lõuna ajaks sai see korda tehtud ning peale seda tekkis võimalus ka koodida natuke. 
+Lisasin meie projekti stseenidele dünaamilised kaamerad ning kirjutasin ka sellele skripti. Nüüd on võimalus kõikiled stseenidel liigudata kaamerat ja sisse välja zoomida, nii hiirega kui klaviatiuuriga.
+Kuid peale seda sai lõbus osa otsa ning meil ühe branchi mergemisega tekkis selline konflikt mis tegi kogu projekti kasutuskõlbmatuks. Õppetund elust enesest ehk ärge tehke mitmekesi ühte stseeni. 
+
+Jääb vaid loota et homne päev on parem ning ei esine nii palju probleeme nagu varasematel päevadel. Homme on ka kliendikohtumine. Selleks ajaks võiks valmis olla viimaste visuaalidega tutorial tase ning ehk isegi veel midagi. 
