@@ -114,3 +114,11 @@ Päeva alguses hävitasime oma main branchi sisu ja selle taastamine võttis nat
 
 Homme tegelen edasi kasutaja info kuvamisega.
 
+
+**Marcus 12. juuni**
+
+Neljanda päeva algus ei olnud just paljulubav, sest algas tõelise kaosega. Arvuti keeldus igasugusest koostööst: ei saanud faile kustutada ega midagi avada. Selgus, et probleem oli seotud iCloudi sünkroniseerimisega, mis oli jäänud kuhugi poolikuks ja lukustas kõik failid. Ainus toimiv lahendus oli lõpuks kasutajast välja logida ning siis sai töö taas jätkuda.
+Peale lõunat asusin edasi looma mängule lehekülgi. See tähendas ka põhjalikku tööd Photoshopis, kus pidin päris palju aega pühendama vajalike sprite'ide loomisele, et visuaalne pool oleks korrektne ja mänguga kooskõlas.
+Hetkel olen jõudnud punkti, kus rohkem lehekülgi ei saa luua, kuna puudub selgus, millised levelid mängu lõpuks tulevad. Järgmise sammuna tuleb nüüd katsetada, kas meie senilootud süsteem võimaldab päris tasemete loomist ning milline oleks parim viis nendega edasi liikuda.
+
+
