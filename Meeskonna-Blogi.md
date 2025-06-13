@@ -20,3 +20,12 @@ Teede süsteemi arendamisel lahendati mitmeid visuaalseid ja tehnilisi probleeme
 
 Päeva lõpus tekkisid suuremad raskused GitHubi versioonihaldusega. Projektis kasvanud failide arv ja paralleelselt tehtud muudatused tõid kaasa konflikte, eriti .meta failidega. Mitmel juhul tuli osa tööst tagasi kerida ning projekt stabiilsele versioonile taastada. See näitas, kui oluline on hoolikas failihaldus ja koordineeritud töö harude vahel.
 Kokkuvõttes oli päev küll tehniliselt pingeline, kuid edasiviiv. Järgmiseks eesmärgiks on panna kokku töötav Tutorial tase, kus kõik senised funktsioonid – alates navigeerimisest kuni UI ja andmebaasini – oleksid integreeritud ja toimivad ühtse tervikuna.
+
+**12 juuni**
+
+Tänane päev algas ootamatu olukorraga, kui projekti põhiharu sisu kustus kogemata. Selle taastamine nõudis veidi aega ja tähelepanu, kuid probleem sai lahendatud ning tööga sai kiiresti edasi liikuda. Seejärel keskenduti stseenide vahelise liikumise loogika loomisele, mille tulemusel saab nüüd igast stseenist liikuda tagasi eelmisesse, näiteks „tagasi“ nupu abil. Lisaks loodi algeline profiilivaade, kus kuvatakse sisse logitud kasutaja põhiandmed – kasutajanimi, e-posti aadress ning konto loomise kuupäev.
+
+Paralleelselt toimus edasiarendus mängumaailma tasemete loomisel. Esmalt valmis lihtne taseme prototüüp, kuhu hiljem lisatakse liikuvad autod. Inspiratsioonina kasutati Tallinna linnaruumi ristmikke, et tagada visuaalne ja liiklusloogiline realistlikkus. Uute ristmike kujundamisel tuli arvestada sõiduteede sujuvuse ning ühenduspunkte puudutavate tehniliste nõuetega. Juba varem loodud skriptid mängisid olulist rolli töövoo kiirendamisel.
+Samal ajal jätkati waypointide süsteemi arendamist ja testimist. Uus lähenemine, mis kasutab punktidevahelist sidumist justkui magnetilise tõmbega, lihtsustas keerulisemate liikumisteede loomist. Lõpuks testiti loodud lahendusi erinevates olukordades ja tasemetes, et veenduda nende töökindluses. Ka GitHubi töövoog sai paremini selgeks, eriti failikonfliktide lahendamise osas, mis loodetavasti aitab vältida edasisi tõrkeid.
+
+Homme on plaanis kohtumine kliendiga, mille eesmärk on saada tagasisidet seni tehtule. Samal ajal jätkub töö profiilivaate täiendamise, waypointide katsetamise ja uute mängutasemete arendamisega. Meeskond liigub edasi kindlas suunas ja tööprotsessid muutuvad iga päevaga sujuvamaks.
