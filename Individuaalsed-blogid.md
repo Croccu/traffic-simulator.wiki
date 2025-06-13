@@ -107,3 +107,10 @@ Homme on plaanis kohtuda kliendiga ja saada temalt tagasisidet. Ise proovin nü�
 **Jan 12. juuni**
 
 Esimeseks sammuks hommikul oli eilne pahandus korda teha. Tõstsin enda scriptid unityst välja, kustutasin branchi ära ja tegime rollbacki ära. Peale seda tegin uue branchi kuhu panin ainult scriptid ja pushisin selle conflicti vabalt maini ära. Kõik need conflictid on väga tüütud, aga kokkuvõttes tänu nendele saan GitHubiga rohkem sõpradeks. Järgmiseks ülesandeks jäi mulle esimese taseme loomine. See on küll paras nikerdamine, aga tegelikult on huvitav. Esimese taseme mõtlesin suvaliselt välja, et saaks lihtsalt mingi põhja maha ja saab proovida sellele autod külge siduda. Peale lõunat otsisin mapsist tükikese meie liiklust ja proovisin seda tegema hakata. Hetkel proovisin viru ringi ja hobujaama ristmiku teha. Veidi teid mudides kannatab isegi päris adekvaatse lahenduse teha. Peab tõdema, et esialgu pealtnäha kerge ülesanne viskad teed ja ristmikud kokku on tegelikult keerukam ja palju rohkem aeganõudvam, kui tundub. Kui tahta kvaliteetsemat tulemust, siis tuleb päris palju punkte teid joonistades toppida, et need ilusti sujuvad oleks. Tuju tegi heaks see, et eile valminud scriptid töötasid ja lihtsustasid täna tööd. Homne plaan on taas jätkata tasemete loomisega.
+
+**Rene 12. juuni**
+
+Päeva alguses hävitasime oma main branchi sisu ja selle taastamine võttis natuke aega. Kui see korda sai hakkasin lisama stseenide vahetamise loogika igale stseenile(tagasi nupp -> viib eelmisele stseenile tagasi jne). Pärast seda tegin valmis algse profiili stseeni, kus kuvatakse sisse logitud kasutaja andmed. Andmed tõmmatakse andmebaasist. Hetkel kuvab ainult kasutajanimi, email ja timestamp(millal konto loodi). 
+
+Homme tegelen edasi kasutaja info kuvamisega.
+
