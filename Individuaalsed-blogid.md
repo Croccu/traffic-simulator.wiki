@@ -158,7 +158,7 @@ Tänast päeva võib lugeda märgiliseks, kuna see oli kogu sprindi esimene prob
 
 **Rico 13. juuni**
 
-Täna sai hulga olulist tehtud. Hommikul valmistasin ette kliendikõne materjalid ning tegime tiimiga koosoleku. Seal jagasin ära prioriteetsed ülesanded ning mõtlesime koos natuke läbi mida järgmine nädal teha ning mis veel kliendikõneks täna vajalik. Tutorial tase sisuliselt lõpetatud.
+Täna sai hulga olulist tehtud. Hommikul valmistasin ette kliendikõne materjalid ning tegime tiimiga koosoleku. Seal jagasin ära prioriteetsed ülesanded ning mõtlesime koos natuke läbi mida järgmine nädal teha ning mis veel kliendikõneks täna vajalik. Tutorial tase sisuliselt lõpetatud ning täna sai ka minu poolt tehtud oluline projekti puhastus, kus viskasin välja kõik kasutuskõlbmatud skriptid vanematest iteratsioonidest ning visuaalsed assetid mida enam pole vaja. 
 
 Kliendikõne oli meil pärastlõunal ning seal rääkisime põgusalt mida oleme teinud ning mis on väljavaated. Näitasime ka ühtlasi milline siiani meie mäng välja näeb. Kliendil ei olnud mitte ühtegi küsimust, probleemi ega ettepanekut, nagu ikka.
 
