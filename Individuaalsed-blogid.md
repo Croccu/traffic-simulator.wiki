@@ -156,7 +156,7 @@ Peale lõunapausi tegelesin mänguvaate UI-ga, kus kujundasin erinevaid nuppe ja
 Tänast päeva võib lugeda märgiliseks, kuna see oli kogu sprindi esimene probleemivaba päev minu jaoks, kõik sujus plaanipäraselt ja ilma tehniliste takistusteta. See annab kindlust, et projekt liigub õiges suunas (loodetavasti).
 
 
-**Marcus 13. juuni**
+**Rico 13. juuni**
 
 Täna sai hulga olulist tehtud. Hommikul valmistasin ette kliendikõne materjalid ning tegime tiimiga koosoleku. Seal jagasin ära prioriteetsed ülesanded ning mõtlesime koos natuke läbi mida järgmine nädal teha ning mis veel kliendikõneks täna vajalik. Tutorial tase sisuliselt lõpetatud.
 
