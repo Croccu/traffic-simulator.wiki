@@ -154,3 +154,12 @@ Seejärel tegelesin sobivate sõidukite otsimisega, mida saaks tulevikus kasutad
 Peale lõunapausi tegelesin mänguvaate UI-ga, kus kujundasin erinevaid nuppe ja paigutuselemente. Alustasin esmaste visandite ja funktsionaalsete vaadete kavandamisega, lähtudes lihtsusest, selgusest ja mängijale loogilisest kasutuskogemusest. UI arendus jääb aktiivseks fookuseks ka nädalavahetusel ning suure tõenäosusega jätkub uue nädala alguses, et viia lahendus kasutajasõbraliku lõpplahenduseni.
 
 Tänast päeva võib lugeda märgiliseks, kuna see oli kogu sprindi esimene probleemivaba päev minu jaoks, kõik sujus plaanipäraselt ja ilma tehniliste takistusteta. See annab kindlust, et projekt liigub õiges suunas (loodetavasti).
+
+
+**Marcus 13. juuni**
+
+Täna sai hulga olulist tehtud. Hommikul valmistasin ette kliendikõne materjalid ning tegime tiimiga koosoleku. Seal jagasin ära prioriteetsed ülesanded ning mõtlesime koos natuke läbi mida järgmine nädal teha ning mis veel kliendikõneks täna vajalik. Tutorial tase sisuliselt lõpetatud.
+
+Kliendikõne oli meil pärastlõunal ning seal rääkisime põgusalt mida oleme teinud ning mis on väljavaated. Näitasime ka ühtlasi milline siiani meie mäng välja näeb. Kliendil ei olnud mitte ühtegi küsimust, probleemi ega ettepanekut, nagu ikka.
+
+Hämmastavalt oleme saatnud päeva õhtusse üsna probleemivabalt ning täna sain ka päriselt ise uut koodi välja mõelda ning stseeni teha. Fokuseerisin viimase lahendusega teede ja loogika utiliseerimisse ning ehitasin korraliku stseeni. Mõned vead jäid veel parandamata, aga nendega saab veel nädalavahetusel tegeleda. 
