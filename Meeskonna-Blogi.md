@@ -29,3 +29,11 @@ Paralleelselt toimus edasiarendus mängumaailma tasemete loomisel. Esmalt valmis
 Samal ajal jätkati waypointide süsteemi arendamist ja testimist. Uus lähenemine, mis kasutab punktidevahelist sidumist justkui magnetilise tõmbega, lihtsustas keerulisemate liikumisteede loomist. Lõpuks testiti loodud lahendusi erinevates olukordades ja tasemetes, et veenduda nende töökindluses. Ka GitHubi töövoog sai paremini selgeks, eriti failikonfliktide lahendamise osas, mis loodetavasti aitab vältida edasisi tõrkeid.
 
 Homme on plaanis kohtumine kliendiga, mille eesmärk on saada tagasisidet seni tehtule. Samal ajal jätkub töö profiilivaate täiendamise, waypointide katsetamise ja uute mängutasemete arendamisega. Meeskond liigub edasi kindlas suunas ja tööprotsessid muutuvad iga päevaga sujuvamaks.
+
+**13 juuni**
+
+Käes on reede ja esimene nädal suveprakitat hakkavki lõpule jõudma. Tänane päev algas meeskonna koosolekuga, kus arutati läbi, mida täna saavutada loodame. Tänased ülesanded jagati kõigi vahel ära ja siis algaski juba töö nende kallal. Waypointidega jõuti täna nii kaugele, et need peaksid nüüd olema lõplikult valmis, nüüd on võimalik teha sirgeid waypointe kahe punktiste splinedega ja kurve rohkemate punktidega. Samuti on waypointidel küljes nodesid, mis muudavad ühendamise visuaalselt paremaks. Veel tehti juurde palju uusi asseteid nagu näiteks autod ja mõned teejupid, nüüd saab juba erinevaid autosid panna meie mängus sõitma. Lisaks nendele asjadele loodi ka autodele despawner, mis kustutab auto oma teekonna lõpppunkti jõudmise järel ära. 
+
+Lisaks projekti kallal töötamisele toimus täna ka kliendiga kohtumine, kus esitleti projekti hetkeseisu ja saadi tagasisidet. Klient oli tehtud tööga rahul ja midagi ette heita tal polnud, samuti polnud ka erilisi soovitusi, seega võib vist töö edukaks lugeda. Kokku sai lepitud ka see, et järgmine kohtumine toimub juba siis, kui on ette näidata üks täielikult mängitav tase.
+
+Järgmisel nädalal jätkub töö testtaseme loomisega ja tuleb luua mängu ka valgusfoorid ja neid juhtiv süsteem, mis tundub praegu olema üsna keeruline ülesanne. Samuti peab hakkama mõtlema mängu skoori süsteemi peale ja kuidas seda luua. Hetkel tundub aga, et projekt on omadega graafikus ja järgmise nädala lõpus ei pea tühjade kätega kaitsmisele minema.
