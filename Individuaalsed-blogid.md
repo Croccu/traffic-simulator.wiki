@@ -169,3 +169,11 @@ Hämmastavalt oleme saatnud päeva õhtusse üsna probleemivabalt ning täna sai
 Käes nädala viimane päev, aeg on läinud väga kiiresti. Hommikul vaatasin kiire pilguga eelnevalt loodud tasemed ja üldise pilguga kogu unity projekti stseenid üle. Seejärel toimus igahommikune meeting. Jagasime uued tegevused laiali. Hetkel sai minu uueks ülesandeks autode despawner luua/korda teha. OOP-i eksami jaoks valmistatud unity lõigus oli mul selline funktsioon juba sees, vaatan kas seda annab uuesti kasutada või tuleb midagi uut teha. See osutus oodatust palju raskemaks. Kuna ma pole väga kaaslase poolt loodud waypoint süsteemis sees olnud, siis kulus kaua aega sellele, et aru saada kuidas täpselt mis töötab ja mida üldse muutma peaks. Peale kliendiga kohtumist tegime kiire lõuna ja siis tegelesin probleemiga edasi. Kulus palju aega probleemi põhjuse leidmisele. Proovisin erinevaid lahendusi, aga midagi ei tundunud toimivat. Lõpuks andis console mulle kindla suuna, milles võib probleem olla. Pärast vaatasin, et üks oluline asi oli terve aeg hierarhias puudu ja jäi veidi tobe tunne, kas see oleks varem tööle hakanud, kui see oleks kohe olemas olnud või tuligi see alles lõpus välja, kui kõik muu oli korras.
 
 Esmaspäevaseks plaaniks on mõni suurem liiklus valmis saada ja vaadata, kuidas kõik korraga tööle hakkab.
+
+**Karl 16. juuni**
+
+Uueld nädalal on kohale jõudnud see, et aega on väga vähe ja teha on palju. Seega jäävad mõned asjad tõenäoliselt mängust välja.
+Mina tegelesin täna Tutorial tasemele waypointide asetamisega ning uute liiklusmärkide loomisega. Täpsemalt said täna valmis kiiruspiirangu märgid ja nende funktsionaalsused, lisaks tegin ka stoppmärgi, mis kasutab hetkel anna teed märgi loogikat ja scripte puhtalt. Veel sobitasin meie mängu koodi tiimikaaslase poolt loodud valgusfoori koodi, mis mingil hetkel millegipärast töötamise lõpetas. 
+Üldiselt oli täna väga tegus ja produktiivne prakitkapäev ja tehtud sai palju. Mainida tuleb ka seda, et täna ei esinenud (vähemalt minul) ühtegi errorit seoses githubi laadimisega, mis on vist esimene selline päev selle praktika jooksul.
+
+Homme on mul plaanis lisada Jani loodud tasemele waypointid ja siis peaks teoorias ka see tase juba funktsionaalne olema. Veel tuleb tiimiga koos mõelda välja kas ja kuidas teha meie mängu punktisüsteem.
