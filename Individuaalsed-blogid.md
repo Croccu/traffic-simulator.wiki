@@ -177,3 +177,9 @@ Mina tegelesin täna Tutorial tasemele waypointide asetamisega ning uute liiklus
 Üldiselt oli täna väga tegus ja produktiivne prakitkapäev ja tehtud sai palju. Mainida tuleb ka seda, et täna ei esinenud (vähemalt minul) ühtegi errorit seoses githubi laadimisega, mis on vist esimene selline päev selle praktika jooksul.
 
 Homme on mul plaanis lisada Jani loodud tasemele waypointid ja siis peaks teoorias ka see tase juba funktsionaalne olema. Veel tuleb tiimiga koos mõelda välja kas ja kuidas teha meie mängu punktisüsteem.
+
+**Jan 16. juuni**
+
+Uus nädal, viimane nädal. Aega on väga vähe ja teha on palju. Tuleb prioritiseerida tähtsamaid asju mis pooleli. Eelmise nädala viimane ülesanne despawner sai valmis, aga reedel kaaslase poolt vist muutus baas script nii, et veidi peab mõtlema, kuidas need omavahel kokku sobitada. See jääb hetkel mul tahaplaanile, sest hädasti oleks vaja saada mõni suurem level valmis, kus on suurem tükk liiklusest ja mitu erinevat liikluselementi koos. Valisin hommikul asukoha välja ja hakkasin kohe tegutsema. Mustamäe liiklus sai lõunaks valmis. Peale lõunat tegin uue despawneri. Otsustasime kambaga, et teeme lihtsa lahenduse võrreldes eelmise testiga ja selle sai ruttu valmis. Hetkel meil on 2 suuremat taset ja järgmiseks sammuks jäi mulle veel üks liiklussõlm otsida ja see valmis teha. Tundub, et eelise stseeniga esineb ikkagi probleeme, millele on vaja lahendus leida. Stseen ei salvesta ilusti ära, tundub, et asi tee splinedes, aga hetkel ei ole õrna aimugi, kuidas see viga võis tekkida. Homne plaan, kui saab asja ilusti korda, siis splinedega veel üks tase luua, kui ei siis assetitega valmis tasemed üle teha ja uusi luua.
+
+Suurim õppetund: Midagi pole kunagi 100% valmis. Alati ilmub midagi juurde, mis vajab lahendamist.
