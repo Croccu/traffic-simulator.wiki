@@ -195,5 +195,5 @@ Homme tegelen fooride loogika ja tasemega edasi.
 
 Tänast päeva alustasin sellega, et jätkasin mängu UI elementide disainimisega, mille olin eelmisel nädalal pooleli jätnud. Sain selle tööga lõpuni ning liikusin edasi mängu erinevate lehekülgede loomise juurde. Täna valmis tasemete vaade koos eelvaadetega, mis kuvab loodud tasemed visuaalselt.
 Pärast seda keskendusin ühe konkreetse taseme visuaalsele parandamisele. Probleem seisnes selles, et meie spline süsteem, mis teid loob, ei kuvand tee keskmist joont korrektselt. Selle lahendamiseks pidin osaliselt ümber tegema alguses loodud skriptid. Õnneks ei olnud probleem keeruline ning sain selle suhteliselt kiiresti lahendatud.
-Homme plaanin jätkata mängu lehtede loomise ja täiendamisega ning disainida uusi elemente vastavalt sellele, mida kaasmeeskonnaliikmed parasjagu vajavad.
+Homme plaanin jätkata mängu lehtede loomise ja täiendamisega ning disainida uusi elemente vastavalt sellele, mida meeskonnaliikmed parasjagu vajavad.
 
