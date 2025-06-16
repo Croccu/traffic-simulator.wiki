@@ -183,3 +183,11 @@ Homme on mul plaanis lisada Jani loodud tasemele waypointid ja siis peaks teoori
 Uus nädal, viimane nädal. Aega on väga vähe ja teha on palju. Tuleb prioritiseerida tähtsamaid asju mis pooleli. Eelmise nädala viimane ülesanne despawner sai valmis, aga reedel kaaslase poolt vist muutus baas script nii, et veidi peab mõtlema, kuidas need omavahel kokku sobitada. See jääb hetkel mul tahaplaanile, sest hädasti oleks vaja saada mõni suurem level valmis, kus on suurem tükk liiklusest ja mitu erinevat liikluselementi koos. Valisin hommikul asukoha välja ja hakkasin kohe tegutsema. Mustamäe liiklus sai lõunaks valmis. Peale lõunat tegin uue despawneri. Otsustasime kambaga, et teeme lihtsa lahenduse võrreldes eelmise testiga ja selle sai ruttu valmis. Hetkel meil on 2 suuremat taset ja järgmiseks sammuks jäi mulle veel üks liiklussõlm otsida ja see valmis teha. Tundub, et eelise stseeniga esineb ikkagi probleeme, millele on vaja lahendus leida. Stseen ei salvesta ilusti ära, tundub, et asi tee splinedes, aga hetkel ei ole õrna aimugi, kuidas see viga võis tekkida. Homne plaan, kui saab asja ilusti korda, siis splinedega veel üks tase luua, kui ei siis assetitega valmis tasemed üle teha ja uusi luua.
 
 Suurim õppetund: Midagi pole kunagi 100% valmis. Alati ilmub midagi juurde, mis vajab lahendamist.
+
+
+**Rene 16. juuni**
+
+Täna oli siiani kõige produktiivsem päev. Tegin valmis uue mängitava taseme. Tegin valmis fooride loogika, kuigi see vajab veel tuunimist. Võtsime kasutusele uue foori disaini, mis on praktilisem ja lihtsam. 
+
+Homme tegelen fooride loogika ja tasemega edasi.
+
