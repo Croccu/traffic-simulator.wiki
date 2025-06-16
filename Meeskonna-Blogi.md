@@ -37,3 +37,11 @@ Käes on reede ja esimene nädal suveprakitat hakkavki lõpule jõudma. Tänane 
 Lisaks projekti kallal töötamisele toimus täna ka kliendiga kohtumine, kus esitleti projekti hetkeseisu ja saadi tagasisidet. Klient oli tehtud tööga rahul ja midagi ette heita tal polnud, samuti polnud ka erilisi soovitusi, seega võib vist töö edukaks lugeda. Kokku sai lepitud ka see, et järgmine kohtumine toimub juba siis, kui on ette näidata üks täielikult mängitav tase.
 
 Järgmisel nädalal jätkub töö testtaseme loomisega ja tuleb luua mängu ka valgusfoorid ja neid juhtiv süsteem, mis tundub praegu olema üsna keeruline ülesanne. Samuti peab hakkama mõtlema mängu skoori süsteemi peale ja kuidas seda luua. Hetkel tundub aga, et projekt on omadega graafikus ja järgmise nädala lõpus ei pea tühjade kätega kaitsmisele minema.
+
+**16 juuni**
+
+Arenduse teise nädala esimene päev algas meil ühise aruteluga, kus vaatasime üle seni tehtud töö ning kaardistasime eesmärgid, mis on arvestades reedest lõppesitlust veel realistlikult saavutatavad. Kuna arendusperioodi on jäänud vaid neli päeva, otsustasime esialgsest ülesannete nimekirjast eemaldada vähem olulised ja ajamahukad funktsioonid ning keskendusime neile, mis on vajalikud vähemalt esmase mängitava mängukogemuse loomiseks. Tänaseks eesmärgiks püstitasime luua töötav tutorial tase, mis saaks edaspidi olla aluseks vähemalt ühe mängitava mängutaseme esitamiseks, koos võimalusega lisada ristmikele liiklusmärke ja valgusfoore.
+
+Töö kulges sujuvalt ning päeva lõpuks suutsime püstitatud eesmärgi suuremas osas täita. Tutorial tase valmis ning sinna lisasime loogika, mille abil saab ristmikele paigutada nii liiklusmärke kui ka valgusfoore. Samuti korrigeerisime ühe loodava taseme tee visuaalseid detaile ning valmistasime tasemete vaate, kus kuvatakse kõik loodud tasemed. Suurimaks takistuseks kujunes päeva alguses  mängu UI-elementide korrektne kuvamine erinevates stseenides. Töökeskkond oli motiveeriv ja koostöö sujus hästi, mistõttu võime öelda, et tegemist oli seni ühe kõige produktiivsema päevaga.
+
+Märkasime, et võrreldes arenduse algusega oleme muutunud organiseeritumaks, suudame paremini planeerida, vältida ajaraiskamist ning hinnata realistlikult, kui palju ühe päevaga jõuab ära teha. Homme plaanime alustada suurema taseme arendamisega, mis tugineb täna loodud tutorial taseme vundamendile.
