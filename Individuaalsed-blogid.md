@@ -213,3 +213,13 @@ Homme on mul plaan hakata uusi waypointe tasemetele lisama ja kõiki funktsionaa
 
 Eile päeva lõpus toimus teede laiuste muutus, seega tänase hommiku esimeseks sammuks oli eile loodud tasemel kõik uuesti paika saada, et teed sobiks omavahel kokku ja asi näeks hea välja. Tase korda tehtud, hakkasin uut taset looma. Proovin Kadrioru liiklust jäljendada. Tallinn on väike, aga head liiklusolukorda on ikkagi keeruline sealt välja otsida, kus saab kõiki meie funktsioone kasutada. Tase 2 (Kadriorg) valmis ja meeskond rahul, uurisin mida järgmiseks teha oleks vaja. Kuna aega on vähe ja tegevusi palju, siis hakkasin vaikselt seda waypoint süsteemi õppima. Samal ajal kui kaaslane teise tasemega tegeles, siis sain juba uuele loodud tasemele neid paigaldama hakata, et saaks asja kiiremini tööle. See ei ole raske, aga pigem lihtsalt peenem näputöö. Peab veidi nokitsema, et liikumine oleks sujuv ja vastassuunas sõitvad autod ei takistaks üksteist. Päeva lõpp jäi veidi toppama, sest buildis oli jälle mingi viga ja pidime rollbackima ja parandama. Homne plaan on Kadriorg kas minu või kaaslase poolt waypointe täis panna: Samuti peab mõtlema, kuidas lahendada taseme hindamissüsteem. Mõned ideed on, mis meil juba mängus sees ka, nt autode despawneri loendur, mida saaks arvutuskäigus ära kasutada. 
 
+
+**Marcus 17. juuni**
+
+Tänane päev algas level selectori lehe arendamisega, kuid sellega ei saanud kaua tegeleda, kuna pidin suunduma tagasi registreerimise, sisselogimise ja profiilivaate arenduse juurde, et tagada kasutajaandmete korrektne salvestumine meie andmebaasi. Hetkel salvestame need Google Sheets’i kaudu. Paroolid said räsitud ning registreeritud kasutajad saavad nüüd edukalt sisse logida. Profiilivaates saab muuta kasutajanime ja e-posti ning vajadusel ka parooli, ilma et peaks sisestama vana parooli.
+Pärast autentimise ja profiilifunktsionaalsuse paika saamist jätkasin level selectori lehe arendamisega, mis osutus üsna ajamahukaks. Tasemete eelvaadete paneeli loomine ja taustapildi blurrimine olid tehniliselt keerukamad kui algselt arvasin.
+Täna õppisin, et kuigi mõni ülesanne võib esmapilgul tunduda lihtne (nagu tasemete valiku vaade), võivad väikesed disainielemendid, näiteks blurrimine või paigutus, võib võtta ootamatult palju aega. Õppisin ka seda, et autentimise ja profiililoogika puhul tasub varakult läbi mõelda kasutajakogemus, näiteks kuidas muuta parooli võimalikult mugavalt.
+Homme plaanin lisada CORS-iga seotud loogika, et kasutajakonto loomine, sisselogimine ning profiiliandmete muutmine ja vaatamine töötaksid ka web buildis.
+
+
+
