@@ -218,7 +218,7 @@ Eile päeva lõpus toimus teede laiuste muutus, seega tänase hommiku esimeseks 
 
 Tänane päev algas level selectori lehe arendamisega, kuid sellega ei saanud kaua tegeleda, kuna pidin suunduma tagasi registreerimise, sisselogimise ja profiilivaate arenduse juurde, et tagada kasutajaandmete korrektne salvestumine meie andmebaasi. Hetkel salvestame need Google Sheets’i kaudu. Paroolid said räsitud ning registreeritud kasutajad saavad nüüd edukalt sisse logida. Profiilivaates saab muuta kasutajanime ja e-posti ning vajadusel ka parooli, ilma et peaks sisestama vana parooli.
 Pärast autentimise ja profiilifunktsionaalsuse paika saamist jätkasin level selectori lehe arendamisega, mis osutus üsna ajamahukaks. Tasemete eelvaadete paneeli loomine ja taustapildi blurrimine olid tehniliselt keerukamad kui algselt arvasin.
-Täna õppisin, et kuigi mõni ülesanne võib esmapilgul tunduda lihtne (nagu tasemete valiku vaade), võivad väikesed disainielemendid, näiteks blurrimine või paigutus, võib võtta ootamatult palju aega. Õppisin ka seda, et autentimise ja profiililoogika puhul tasub varakult läbi mõelda kasutajakogemus, näiteks kuidas muuta parooli võimalikult mugavalt.
+Täna õppisin, et kuigi mõni ülesanne võib esmapilgul tunduda lihtne (nagu tasemete valiku vaade), võivad väikesed disainielemendid, näiteks blurrimine või paigutus võtta ootamatult palju aega. Õppisin ka seda, et autentimise ja profiililoogika puhul tasub varakult läbi mõelda kasutajakogemus, näiteks kuidas muuta parooli võimalikult mugavalt.
 Homme plaanin lisada CORS-iga seotud loogika, et kasutajakonto loomine, sisselogimine ning profiiliandmete muutmine ja vaatamine töötaksid ka web buildis.
 
 
