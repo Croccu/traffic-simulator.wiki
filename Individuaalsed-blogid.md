@@ -203,3 +203,8 @@ Täna jätkasin tööd taseme kallal. Lisasin uued autode tuleku suunad, spawner
 
 Homme teen sisselogimise ja konto loomise korda või tegelen foori loogikaga.
 
+**Karl 17. juuni**
+
+Täna jätkasin tööd liiklusmärkide tegemisega ning nüüdseks peaksid need täiesti töötavad olema. Täna tuli ette jälle palju erroreid ja konflikte githubiga, nüüd aga oskan neid juba päris kiirelt lahendada. Sellegi poolest sai täna erinevate vigade tõttu tehtud natuke vähem, kui oli loodetud, aga midagi siiski. Nüüd ongi jäänud veel mingisugune punktisüsteem välja mõelda kui selleks aega jääb ja siis juba tasemed kokku panna. Lisaks olin abiks uute waypointide sobitamisega ülejäänud mängu loogikaga, mis võttis arvatust kauem aega, aga nüüd peaksid olema autode waypointid lihtsamini kasutatavad, kui enne.
+
+Homme on mul plaan hakata uusi waypointe tasemetele lisama ja kõiki funktsionaalsusei veel üle kontrollima. Samuti tuleb algust teha punktisüsteemi loomisega, aga praegu tundub see natuke liiga suur töö, mida kahe päevaga lisaks teistele asjadele valmis saada.
