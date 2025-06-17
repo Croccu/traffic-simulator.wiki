@@ -197,3 +197,9 @@ Tänast päeva alustasin sellega, et jätkasin mängu UI elementide disainimiseg
 Pärast seda keskendusin ühe konkreetse taseme visuaalsele parandamisele. Probleem seisnes selles, et meie spline süsteem, mis teid loob, ei kuvand tee keskmist joont korrektselt. Selle lahendamiseks pidin osaliselt ümber tegema alguses loodud skriptid. Õnneks ei olnud probleem keeruline ning sain selle suhteliselt kiiresti lahendatud.
 Homme plaanin jätkata mängu lehtede loomise ja täiendamisega ning disainida uusi elemente vastavalt sellele, mida meeskonnaliikmed parasjagu vajavad.
 
+**Rene 17. juuni**
+
+Täna jätkasin tööd taseme kallal. Lisasin uued autode tuleku suunad, spawnerid ja despawnerid. Samaaegselt tegelesin ka fooride loogika arendamisega. Tekitasin seose fooride vahel, et saaks lihtsamini fooride ajastusi. See vajab veel tööd. Päeva teises pooles panin meie mängu veebi. Seal sain teada, et meie andmebaas ei ole veebilehelt kättesaadav(cors error) ehk konto loomine/sisselogimine ei tööta. 
+
+Homme teen sisselogimise ja konto loomise korda või tegelen foori loogikaga.
+
