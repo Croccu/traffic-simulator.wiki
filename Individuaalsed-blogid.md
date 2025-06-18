@@ -233,4 +233,9 @@ Tänast päeva alustasin sellega, et lisasin tiimikaaslase tehtud uued waypointi
 
 Homme on mul plaanis teha korda veel mõni liiklusmärk, mis uute waypointide tõttu hetkel ei tööta. Lisaks sellele plaanin teha ka mõnele tasemele veel natuke kujundust.
 
+**Jan 18. juuni**
+
+Nagu eile kokku lepitud, siis teen hommikul kohe ühe lihtsama taseme juurde. Kui see valmis, siis tuleb see waypoint'idega ära katta. Tase valmis, hakkasin uut waypoint süsteemi õppima, mis eile valmis sai. Sellega on kõvasti parem autode liiklust sinna joonistada, kui manuaalselt ükshaaval punkte ühendada jne. Suur tänu kaaslasele!! Esimesed autod said liikuma ja esimest korda selle kahe nädala jooksul on tunne, et asi hakkab lõpuks ilmet võtma. Sellega võib rahule jääda. Peale lõunat oli meil veel kiire meeting. Seal sain uueks ülesandeks teha juba maha paigaldatud liiklusmärkidele eemaldamise võimalus. Samuti parandada meie märkide pööramise funktsiooni. Q ja E klahvidele lisaks rullikuga nende keeramine. Nende funktsioonide lisamine käis üpris kergelt ja kiiresti. Kuna aega on vähe ja teha on palju, siis tuli kodus jätkata. Järgmiseks hakkasin CameraControllerit värskendama. Oli vaja teha mõned muudatused, et zoomimine oleks parem ja ei kattuks märkide pööramisega. Need vajalikud muudatused said ka tehtud. Lõpetuseks proovisin veel veidi punktisüsteemi lisada, mille esialgse versiooni sain tööle.
+
+Homne plaan on ilmselt täna hommikul loodud tasemele visuaalset täiendada, maju ja rohelust lisada. Rohkem ma hetkel ette ei tea, kas lisandub meil homme midagi plaani juurde või mis mulle veel trello boardist kätte satub.
 
