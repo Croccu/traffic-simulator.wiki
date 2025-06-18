@@ -55,3 +55,12 @@ Päeva lõpu poole tekkisid nagu ka kombeks mõningad takistused: mingil põhjus
 Vaatamata probleemidele on endiselt positiivne meeleolu ning tiimis toimus aktiivne koostöö. Vajadusel aitasime üksteist nii Githubi kui ka mänguloogika sobitamisega.
 
 Homme on plaanis waypointidega jätkata, pooleliolevad tasemed ära mappida ning kui aega jääb, alustada ka punktisüsteemi loogika kavandamisega. Mõned ideed meil juba on, mida seal ära kasutada. Samuti peaks homme kliendiga veel ühendust võtma, et näidata enda edusamme ja praegust seisu, kuidas autod liiguvad ja loogikat jälgivad. 
+
+**18 juuni**
+
+Eelviimane arendus päev ja meeskond oli hommikul päris väsinud. See õnneks muutus, kui saime tööle uue waypointide loogika, mis tegi waypointide lisamise inimlikumaks. Lõbu ei kestnud kaua, sest nagu tavaks on, ühe probleemi lahendus tekitab 2 juurde. 
+Uus waypointide süsteem pani mõned autod külg ees või tagurpidi sõitma. Lisaks autod hakkasid üksteisest läbi sõitma. Seda parandame siiani.
+Enne lõunat suutsime sisselogimise ja konto loomise veebis tööle saada ilma, et CORS error meid takistaks. See, et meie programm tööle läks oli ootamatu. Lahendus oli andmed saata plain formaadis mitte JSON-is. Miks see nii on? Keegi ei tea.
+Peale lõunat tegime stand-upi. Rääkisime, mida meil veel juurde lisada või täiendada(paus nupp funktsionaalsus, car controller, foorid, juhend, tagasi nupp funktsionaalsus, eemalda autod stseenist nupp, waypoints jne). Pärast seda täiendasime Trellot ja jagasime ülesanded laiali.Peale stand-upi oli motivatsioon kõrge ja töö jätkus täies hoos. Saime tööle fooride ja liiklusmärkide eemaldamise, liiklusmärkide rotateerumine hiirega, uued prefab’id fooridele, uus UI fooride kuvamiseks ja autode ridade vahetamine. Saime valmis ka mängu juhendi.
+
+Homme on kindel plaan tegeleda kliendi tagasiside dokumendiga, aga muidu vaatame jooksvalt.
