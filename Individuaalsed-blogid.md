@@ -221,5 +221,10 @@ Pärast autentimise ja profiilifunktsionaalsuse paika saamist jätkasin level se
 Täna õppisin, et kuigi mõni ülesanne võib esmapilgul tunduda lihtne (nagu tasemete valiku vaade), võivad väikesed disainielemendid, näiteks blurrimine või paigutus võtta ootamatult palju aega. Õppisin ka seda, et autentimise ja profiililoogika puhul tasub varakult läbi mõelda kasutajakogemus, näiteks kuidas muuta parooli võimalikult mugavalt.
 Homme plaanin lisada CORS-iga seotud loogika, et kasutajakonto loomine, sisselogimine ning profiiliandmete muutmine ja vaatamine töötaksid ka web buildis.
 
+**Rene 18. juuni**
+
+Täna alustasin taseme täiustamisega. Peale seda hakkasin uut lahendust fooride jaoks välja mõtlema. See ei õnnustunud ning see idee tuli prügikasti visata. Peale seda proovisin teist lahendust. See ka ei õnnestunud ja hakkasin olemasolevat täiendama. Eile oli probleem, et CORS error tekkis, kui oli soov mängu seest andmebaasiga suhelda. Katse eksituse meetodil suutsime selle probleemi lahendada. Peale stand-upi tekkis uus inspiratsioon fooride lahenduse jaoks, mille saime ka lõpuks tööle.
+
+Homme vaatan värske pilguga, mida teha vaja.
 
 
