@@ -227,4 +227,10 @@ Täna alustasin taseme täiustamisega. Peale seda hakkasin uut lahendust fooride
 
 Homme vaatan värske pilguga, mida teha vaja.
 
+**Karl 18. juuni**
+
+Tänast päeva alustasin sellega, et lisasin tiimikaaslase tehtud uued waypointid ühe leveli peale ja proovisin seal autod sõitma saada. Võttis natuke aega ja nokitsemist aga lõpuks sai üsna kerge vaevaga selle tehtu, küll aga sõitsid nad veidi imelikult, seda peab veel uurima. Seejärel asusin parandama tasemete kasutajapoolt, nimelt lisasin võimaluse valitud objekti niiöelda käest panna ja tegin ka veidi UI uuendusi. Päeva keskel tegime ka ühe koosoleku, kus panime paika mida proovime veel jõuda teha ja sealt sain mina koos veel ühe kaasvõitlejaga ülesandeks teha korda valgusfoorid. Nendega madistasime peaaegu kella kuueni õhtul aga tundub, et töötavad.
+
+Homme on mul plaanis teha korda veel mõni liiklusmärk, mis uute waypointide tõttu hetkel ei tööta. Lisaks sellele plaanin teha ka mõnele tasemele veel natuke kujundust.
+
 
