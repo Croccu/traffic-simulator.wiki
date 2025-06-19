@@ -296,3 +296,9 @@ Homme on kaitsmine.
 Käes on arenduse viimane päev. Need on vist kõige kiiremad kaks nädalat, mis mul on olnud. Kõigepealt testisin hommikul eile loodud loogikaid: punktide arvutus, kuidas kaamerad liiguvad jne. Autode sõitmine ja CarController on hetkel veel bugine. Peale seda jätkasin punktisüsteemi testimise ja mõtlemisega, kas ja mida võiks muuta, et seda paremaks ja huvitavamaks teha. Toimus ka viimane kohtumine kliendiga enne homset tähtsat päeva. Lisasin ka kiire UI pop-upi, kus on kirjas level complete ja taseme saavutatud score. Selle sai tööle. Peale selle tegelesin veel kaamera fiximisega, et saaks sisse zoomituna kogu leveli läbi liikuda. Kuna meil osad tasemed muutusid, siis on vaja ka teisele sõidusüsteemile max autode kogus, scoring jne lisada. Päeva jooksul tekkis veel igast pisemaid tegevusi, mis vajasid lahendust. 
 
 Tänase või üldse selle kahe nädala suurim õppetund on see, et niipea ei taha enam ühegi mängu loomisega tegeleda. Samuti meeskonna koostöö sujuvus ja tähtsus. Lahendada sisemisi ja tehnoloogilisi probleeme ühiselt, et ei jääks midagi õhku rippuma.
+
+**Rico 19. juuni**
+
+Täna keskendusin liiklusloogika täiustamisele. Jagasin CarController_v3'e skriptid väiksemateks loogilisteks osadeks, et muuta süsteem selgemaks ja hallatavamaks. Parandasin olukorda, kus autod sõitsid üksteisele otsa – lisasin eesolevate autode tuvastuse ja ohutu pidurdusloogika. Samuti tagasin, et autod reageeriksid korrektselt valgusfooridele, stoppmärkidele ja anna teed tsoonidele. Töötasin ka automaatse despawn'i ning ummikute vältimise mehhanismide kallal. Giti pooles oli vaja lahendada merge-konflikt, misjärel tõstsin õiged failid peaharusse käsitsi. Süsteem töötab nüüd stabiilselt ja peaaegu usaldusväärselt.
+
+Homse kaitsmise jaoks lõin README.md faili ja ning valmistasin koos teistega ette homset esitlust ning testisin veel viimast korda mängu. Homme vaja veel kõige viimane build üles panna.
