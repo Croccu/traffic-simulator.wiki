@@ -270,7 +270,12 @@ Olen jõudnud arusaamale et ei saa fokusseerida sellele Mustamäe tasemele, kuna
 
 **Marcus 19. juuni**
 
-Täna alustasin päevaga sellega, et täiendasin levelivaliku vaadet, lisades sinna ühe leveli detailsema vaate, ning viisin lõpuni instruktsioonivaate koos videoga, mis näitab mängu läbimängimist, et kasutaja saaks enne mängu alustamist aru, mis teda ees ootab, see osa tundus eriti oluline, et vältida segadust ja toetada mängust arusaamist, päeva teises pooles vaatasin süsteemselt üle kõikide vaadete nupuvajutused, kontrollisin, et kõik vajalikud seaded ja vood toimiksid loogiliselt ja sujuvalt, ning lõpuks sai kogu mäng sellisesse seisu, et võib lugeda selle valmisolekuks, tundsin korraga nii kergendust kui ka rahulolu, et üks pikk ja tehniliselt mitmetahuline protsess on jõudnud lõpuni, ning sain kinnitust, kui oluline on lõppfaasis süsteemne ja terviklik ülevaatus, sest alles siis hakkavad mõned pisidetailid ja katkised seosed silma, õppisin, et isegi kui tehniline arendus on valmis, siis kasutajakogemus kujuneb alles siis, kui kõik vaated ja interaktsioonid töötavad tervikuna, ja see nõuab kannatlikkust, tähelepanelikkust, ning harjumust testida oma tööd nagu oleksin ise lõppkasutaja.
+Täna alustasin päevaga sellega, et täiendasin leveli valiku vaadet. Lisasin sinna ühe leveli detailsema vaate.
+Viisin lõpuni ka instruktsioonivaate koos videoga, mis näitab mängu läbimängimist. See tundus eriti oluline, et vältida segadust ja toetada mängust arusaamist enne selle alustamist.
+Päeva teises pooles vaatasin süsteemselt üle kõikide vaadete nupuvajutused. Kontrollisin, et kõik vajalikud seaded ja vood toimiksid loogiliselt ja sujuvalt.
+Päeva lõpuks oli mängu kõik olulisemad vaated ja funktsioonid valmis ning moodustasid tervikliku ja loogiliselt toimiva süsteemi. Kõike, mis algselt planeeritud sai, ei jõudnud me ajapuuduse tõttu täielikult ellu viia. Sellegipoolest olen väga rahul sellega, mida suutsime niivõrd lühikese ajaga saavutada. Kõik peamised mänguosad said realiseeritud ning moodustasid tugeva ja kasutajasõbraliku terviku.
+See protsessi lõppfaas andis tugeva kinnituse, kui oluline on süsteemne ja terviklik ülevaatus, alles siis hakkavad silma väiksemad vead, katkised seosed või kasutusmugavust häirivad detailid.
+Õppisin, et tehniline valmis saamine on vaid pool tööd. Tõeline kasutajakogemus sünnib siis, kui kõik vaated ja interaktsioonid toetavad üksteist loomulikult ja sujuvalt. See nõuab tähelepanelikkust, kannatlikkust ja oskust testida oma tööd nagu oleksin ise lõppkasutaja.
 
 **Karl 19. juuni**
 
