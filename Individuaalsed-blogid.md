@@ -239,3 +239,10 @@ Nagu eile kokku lepitud, siis teen hommikul kohe ühe lihtsama taseme juurde. Ku
 
 Homne plaan on ilmselt täna hommikul loodud tasemele visuaalset täiendada, maju ja rohelust lisada. Rohkem ma hetkel ette ei tea, kas lisandub meil homme midagi plaani juurde või mis mulle veel trello boardist kätte satub.
 
+**Marcus 18. juuni**
+
+Tänase päeva alguses lõpetasin leveli valiku vaate (level selectori) kujunduse. Oli hea tunne jälle üks vaade terviklikult valmis saada, sest see vaade on mängu struktuuri mõistes oluline ja annab mängijale esmamulje meie töö kvaliteedist.
+Pärast seda suunasin tähelepanu registreerimise ja sisselogimise osale, sest tekkis ootamatu tehniline probleem, meie Unity WebGL build ei suutnud suhelda Google Sheets andmebaasiga. See osutus päris keeruliseks, sest olime varasemalt kasutanud application/json tüüpi päringut, mis põhjustas CORS-i vea ja takistas andmete liikumist. Pärast pikka katsetamist ja veatuvastust saime lõpuks aru, et tuleb kasutada plain/text, mis lahendas probleemi. See oli oluline tehniline õppetund, isegi väiksed detailid, nagu content-type, võivad veebipõhises arenduses mängu olulise osa täielikult blokeerida.
+Päeva teises pooles lõin uue juhendi lehe vaate, kuhu lisasin mängu kasutajaliidese (UI) nuppude selgitused ja olulised klahvikombinatsioonid (keybindid), mida mängu mängimisel vaja läheb. See on eriti vajalik uutele kasutajatele, et nad ei peaks katse-eksituse meetodil välja mõtlema, kuidas mäng töötab.
+Homseks plaaniks on vaadata üle kogu projekti vaated, need ära ühendada kui veel ei ole, vaadata ära UI nuppude suurused lõplikult ja lihvida projekti, sealt kus vaja, et reedel saaks juba esitleda!
+
