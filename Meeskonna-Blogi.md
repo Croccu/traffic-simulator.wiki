@@ -64,3 +64,8 @@ Enne lõunat suutsime sisselogimise ja konto loomise veebis tööle saada ilma, 
 Peale lõunat tegime stand-upi. Rääkisime, mida meil veel juurde lisada või täiendada(paus nupp funktsionaalsus, car controller, foorid, juhend, tagasi nupp funktsionaalsus, eemalda autod stseenist nupp, waypoints jne). Pärast seda täiendasime Trellot ja jagasime ülesanded laiali.Peale stand-upi oli motivatsioon kõrge ja töö jätkus täies hoos. Saime tööle fooride ja liiklusmärkide eemaldamise, liiklusmärkide rotateerumine hiirega, uued prefab’id fooridele, uus UI fooride kuvamiseks ja autode ridade vahetamine. Saime valmis ka mängu juhendi.
 
 Homme on kindel plaan tegeleda kliendi tagasiside dokumendiga, aga muidu vaatame jooksvalt.
+
+**19 juuni**
+
+Mänguarenduse viimane päev kulges täna hoogsalt ja sihipäraselt – iga tiimiliige keskendus oma ala viimaste lihvide tegemisele. Täiendasime levelivaliku ja instruktsioonivaateid, lisasime õpetava video, korrigeerisime UI nupuloogikaid ning veendusime, et kõik stseenid töötaksid tervikuna loogiliselt. Arenduses said valmis vähemalt kolm täismahus taset, millele loodi töökorras waypointid, kujundused ja liiklusmärkidega interaktiivne liiklusloogika. Erilist tähelepanu pöörasime sellele, et autod reageeriksid õigesti nii stoppmärkidele, fooridele kui ka eesolevatele autodele, vältides nende otsasõitu. Samal ajal käis ka pidev süsteemi testimine ja väiksemate UI paranduste tegemine. Lahendasime käsitsi keeruka Git merge-konflikti ning tõstsime kõik vajalikud failid tagasi peaharusse. Kuigi aja- ja närvikulu oli suur, suutsime lõpuks mängu viia usaldusväärselt töötava seisuni. Homme ootab ees esitluspäev ja lõplik build on valmis üles laadimiseks.
+
