@@ -197,6 +197,10 @@ Tänast päeva alustasin sellega, et jätkasin mängu UI elementide disainimiseg
 Pärast seda keskendusin ühe konkreetse taseme visuaalsele parandamisele. Probleem seisnes selles, et meie spline süsteem, mis teid loob, ei kuvand tee keskmist joont korrektselt. Selle lahendamiseks pidin osaliselt ümber tegema alguses loodud skriptid. Õnneks ei olnud probleem keeruline ning sain selle suhteliselt kiiresti lahendatud.
 Homme plaanin jätkata mängu lehtede loomise ja täiendamisega ning disainida uusi elemente vastavalt sellele, mida meeskonnaliikmed parasjagu vajavad.
 
+**Rico 16. juuni**
+
+Mängisin täna veel kodus iseseisvalt uue waypointide süsteemiga. Tegin seda meie uues Mustamäe tasemes. Üsna keeruline tase ning kui varem oli loogika ehitatud Tutorial tasemele, siis tänu keerulisele teede paigutusele tahab see palju muudatusi veel saada. Aga tervisliku seisundi tõttu koolis kohapeal täna osa ei võtnud
+
 **Rene 17. juuni**
 
 Täna jätkasin tööd taseme kallal. Lisasin uued autode tuleku suunad, spawnerid ja despawnerid. Samaaegselt tegelesin ka fooride loogika arendamisega. Tekitasin seose fooride vahel, et saaks lihtsamini fooride ajastusi. See vajab veel tööd. Päeva teises pooles panin meie mängu veebi. Seal sain teada, et meie andmebaas ei ole veebilehelt kättesaadav(cors error) ehk konto loomine/sisselogimine ei tööta. 
@@ -220,6 +224,15 @@ Tänane päev algas level selectori lehe arendamisega, kuid sellega ei saanud ka
 Pärast autentimise ja profiilifunktsionaalsuse paika saamist jätkasin level selectori lehe arendamisega, mis osutus üsna ajamahukaks. Tasemete eelvaadete paneeli loomine ja taustapildi blurrimine olid tehniliselt keerukamad kui algselt arvasin.
 Täna õppisin, et kuigi mõni ülesanne võib esmapilgul tunduda lihtne (nagu tasemete valiku vaade), võivad väikesed disainielemendid, näiteks blurrimine või paigutus võtta ootamatult palju aega. Õppisin ka seda, et autentimise ja profiililoogika puhul tasub varakult läbi mõelda kasutajakogemus, näiteks kuidas muuta parooli võimalikult mugavalt.
 Homme plaanin lisada CORS-iga seotud loogika, et kasutajakonto loomine, sisselogimine ning profiiliandmete muutmine ja vaatamine töötaksid ka web buildis.
+
+**Rico 17. juuni**
+
+Finaliseerisin täna ära Waypointide koodi ning lisasin kaks helper tooli meie Unity editori. Üks mis eemaldaks kõik duplikaat waypointid ning teine mis reconnectiks automaatselt ära kõik disconnectinud waypointid (varem loodud segmentide põhjal). Päeva teises pooles hakkasin kohandama CarControllerit vastavalt viimastele muudatustele. 
+Sain mingi aja jooksul autod üsna hõlpsalt tööle kuid eriolukordades autod ikkagi käituvad veidralt. CarControlleriga suurtes _map_'ides esineb ikkagi ohtralt käitumist mida ette ei osanud näha. Teed ühe asja korda, kaks probleemi tulevad esile. 
+Töötasin kuni südaööni välja selle kallal, millele käis kaasa tihe testimine, debugimine.
+
+Vaikselt hakkab ka projekt ilmet võtma, enamus asjad valmis, palju asju ka välja visatud kuid üldjoontes ikkagi seis palju parem kui enne.
+Homme teen edasi seda ja veel lihvin seda koodi.
 
 **Rene 18. juuni**
 
@@ -245,4 +258,13 @@ Tänase päeva alguses lõpetasin leveli valiku vaate (level selectori) kujundus
 Pärast seda suunasin tähelepanu registreerimise ja sisselogimise osale, sest tekkis ootamatu tehniline probleem, meie Unity WebGL build ei suutnud suhelda Google Sheets andmebaasiga. See osutus päris keeruliseks, sest olime varasemalt kasutanud application/json tüüpi päringut, mis põhjustas CORS-i vea ja takistas andmete liikumist. Pärast pikka katsetamist ja veatuvastust saime lõpuks aru, et tuleb kasutada plain/text, mis lahendas probleemi. See oli oluline tehniline õppetund, isegi väiksed detailid, nagu content-type, võivad veebipõhises arenduses mängu olulise osa täielikult blokeerida.
 Päeva teises pooles lõin uue juhendi lehe vaate, kuhu lisasin mängu kasutajaliidese (UI) nuppude selgitused ja olulised klahvikombinatsioonid (keybindid), mida mängu mängimisel vaja läheb. See on eriti vajalik uutele kasutajatele, et nad ei peaks katse-eksituse meetodil välja mõtlema, kuidas mäng töötab.
 Homseks plaaniks on vaadata üle kogu projekti vaated, need ära ühendada kui veel ei ole, vaadata ära UI nuppude suurused lõplikult ja lihvida projekti, sealt kus vaja, et reedel saaks juba esitleda!
+
+**Rico 18. juuni**
+
+Täna nägin vaeva ning murdsin ohtralt pead jälle CarControlleriga. Päeva lõpuks oli kasvanud umbes 230 realisest, üsnagi tagasihoidlikust ning lõdvade reeglitega koodist saanud umbes 600 realine ülimalt keerukas Controller. kuna Mustamäe kaart mille peal seda kõige rohkem testisin, omab mitmes kohas mitmerealisi teid, ei töötanud see CarController seal üldse hästi. 
+Otsustasin lisada _spatial proximity_'t kasutava loogika mis lubab autodel vahetada iseseisvalt radu. See aga on loonud hunniku uusi probleeme, kus autod jäävad suvaliselt seisma, ei reageeri enam teistele autodele jms. 
+Lisasin ka uue Editor tooli, mis lubab kõiki autoga seotud settinguid _reset_'ida. See tegi lihtsamaks autode kontrollimise ning kindlate väärtuste ühisel muutmisel. 
+Tegelesin antud koodiga kuni hiliste öötundideni välja ning vahetult enne 03.00 panin arvuti kinni. Homme vaja veel seda poleerida ning viimased _bug_'id vaja ära parandada.
+Olen jõudnud arusaamale et ei saa fokusseerida sellele Mustamäe tasemele, kuna antud tase nii keeruline, et seal alati midagi valesti. Homme võtan mõne teise lihtsama taseme ning katsetan sellega.
+
 
