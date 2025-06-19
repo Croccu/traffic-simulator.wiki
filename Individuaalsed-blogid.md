@@ -1,4 +1,4 @@
-# Arendusperioodi individuaalsed blogid 09.06-20.06
+# Esimene nädal
 
 ## **9. juuni**
 
@@ -179,6 +179,8 @@ Hämmastavalt oleme saatnud päeva õhtusse üsna probleemivabalt ning täna sai
 Käes nädala viimane päev, aeg on läinud väga kiiresti. Hommikul vaatasin kiire pilguga eelnevalt loodud tasemed ja üldise pilguga kogu unity projekti stseenid üle. Seejärel toimus igahommikune meeting. Jagasime uued tegevused laiali. Hetkel sai minu uueks ülesandeks autode despawner luua/korda teha. OOP-i eksami jaoks valmistatud unity lõigus oli mul selline funktsioon juba sees, vaatan kas seda annab uuesti kasutada või tuleb midagi uut teha. See osutus oodatust palju raskemaks. Kuna ma pole väga kaaslase poolt loodud waypoint süsteemis sees olnud, siis kulus kaua aega sellele, et aru saada kuidas täpselt mis töötab ja mida üldse muutma peaks. Peale kliendiga kohtumist tegime kiire lõuna ja siis tegelesin probleemiga edasi. Kulus palju aega probleemi põhjuse leidmisele. Proovisin erinevaid lahendusi, aga midagi ei tundunud toimivat. Lõpuks andis console mulle kindla suuna, milles võib probleem olla. Pärast vaatasin, et üks oluline asi oli terve aeg hierarhias puudu ja jäi veidi tobe tunne, kas see oleks varem tööle hakanud, kui see oleks kohe olemas olnud või tuligi see alles lõpus välja, kui kõik muu oli korras.
 
 Esmaspäevaseks plaaniks on mõni suurem liiklus valmis saada ja vaadata, kuidas kõik korraga tööle hakkab.
+
+# Esimene nädal
 
 ## **16. juuni**
 
