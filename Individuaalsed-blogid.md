@@ -285,3 +285,9 @@ Homme ongi juba kaitsmine, nii et tuleb loota, et mäng ka homme hommikul samamo
 Täna tegelesin peamiselt sellega, et saada valmis lõpp produkt, mida saaks veebi üles laadida ja homme kaitsmistel näidata. Selle jaoks oli vaja lisada levelitele kaunistavaid elemente nt: puid, põõsaid, maju, parklaid jne. Kui see sai tehtud ja mäng oli üles laaditud oli vaja hakata erinevaid tõrkeid lahendama, mis tekkisid, kui mängu veebi üles laadisin. Pärast seda tegelesin auto spawneri parandamisega. Kui see tehtud, hakkasin jälle väikesed parandusi tegema erinevatele stseenidele. 
 
 Homme on kaitsmine.
+
+**Jan 19. juuni**
+
+Käes on arenduse viimane päev. Need on vist kõige kiiremad kaks nädalat, mis mul on olnud. Kõigepealt testisin hommikul eile loodud loogikaid: punktide arvutus, kuidas kaamerad liiguvad jne. Autode sõitmine ja CarController on hetkel veel bugine. Peale seda jätkasin punktisüsteemi testimise ja mõtlemisega, kas ja mida võiks muuta, et seda paremaks ja huvitavamaks teha. Toimus ka viimane kohtumine kliendiga enne homset tähtsat päeva. Lisasin ka kiire UI pop-upi, kus on kirjas level complete ja taseme saavutatud score. Selle sai tööle. Peale selle tegelesin veel kaamera fiximisega, et saaks sisse zoomituna kogu leveli läbi liikuda. Kuna meil osad tasemed muutusid, siis on vaja ka teisele sõidusüsteemile max autode kogus, scoring jne lisada. Päeva jooksul tekkis veel igast pisemaid tegevusi, mis vajasid lahendust. 
+
+Tänase või üldse selle kahe nädala suurim õppetund on see, et niipea ei taha enam ühegi mängu loomisega tegeleda. Samuti meeskonna koostöö sujuvus ja tähtsus. Lahendada sisemisi ja tehnoloogilisi probleeme ühiselt, et ei jääks midagi õhku rippuma.
