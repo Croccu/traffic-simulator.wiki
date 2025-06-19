@@ -271,3 +271,10 @@ Olen jõudnud arusaamale et ei saa fokusseerida sellele Mustamäe tasemele, kuna
 **Marcus 19. juuni**
 
 Täna alustasin päevaga sellega, et täiendasin levelivaliku vaadet, lisades sinna ühe leveli detailsema vaate, ning viisin lõpuni instruktsioonivaate koos videoga, mis näitab mängu läbimängimist, et kasutaja saaks enne mängu alustamist aru, mis teda ees ootab, see osa tundus eriti oluline, et vältida segadust ja toetada mängust arusaamist, päeva teises pooles vaatasin süsteemselt üle kõikide vaadete nupuvajutused, kontrollisin, et kõik vajalikud seaded ja vood toimiksid loogiliselt ja sujuvalt, ning lõpuks sai kogu mäng sellisesse seisu, et võib lugeda selle valmisolekuks, tundsin korraga nii kergendust kui ka rahulolu, et üks pikk ja tehniliselt mitmetahuline protsess on jõudnud lõpuni, ning sain kinnitust, kui oluline on lõppfaasis süsteemne ja terviklik ülevaatus, sest alles siis hakkavad mõned pisidetailid ja katkised seosed silma, õppisin, et isegi kui tehniline arendus on valmis, siis kasutajakogemus kujuneb alles siis, kui kõik vaated ja interaktsioonid töötavad tervikuna, ja see nõuab kannatlikkust, tähelepanelikkust, ning harjumust testida oma tööd nagu oleksin ise lõppkasutaja.
+
+**Rene 19. juuni**
+
+Täna tegelesin peamiselt sellega, et saada valmis lõpp produkt, mida saaks veebi üles laadida ja homme kaitsmistel näidata. Selle jaoks oli vaja lisada levelitele kaunistavaid elemente nt: puid, põõsaid, maju, parklaid jne. Kui see sai tehtud ja mäng oli üles laaditud oli vaja hakata erinevaid tõrkeid lahendama, mis tekkisid, kui mängu veebi üles laadisin. Pärast seda tegelesin auto spawneri parandamisega. Kui see tehtud, hakkasin jälle väikesed parandusi tegema erinevatele stseenidele. 
+
+Homme on kaitsmine.
+
