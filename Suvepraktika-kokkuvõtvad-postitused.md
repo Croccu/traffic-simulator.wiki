@@ -30,7 +30,7 @@ Kolm mõtet/tarkust mis suvepraktikast kaasa võtan:
 
 ## Marcus
 
-Kui peaksin kogu suvepraktika kirjeldama ühe sõnaga, oleks see Ameerika mäed. Esimene päev arenduses tundus nagu oleksin visatud tundmatusse vette, kõik oli uus ja võõras. Kasutatavad tehnoloogiad polnud tuttavad, tuli palju katsetada, eksida ja uuesti proovida. See protsess kordus mitmeid kordi, aga just läbi nende eksimuste hakkasin samm-sammult arenema ja rohkem asjadest aru saama.
+Kui peaksin kogu suvepraktikat kirjeldama ühe sõnaga, oleks see Ameerika mäed. Esimene päev arenduses tundus nagu oleksin visatud tundmatusse vette, kõik oli uus ja võõras. Kasutatavad tehnoloogiad polnud tuttavad, tuli palju katsetada, eksida ja uuesti proovida. See protsess kordus mitmeid kordi, aga just läbi nende eksimuste hakkasin samm-sammult arenema ja rohkem asjadest aru saama.
 Kõige olulisem sündmus kogu suvepraktika jooksul oli minu jaoks hetk, kui suvepraktika eelviimasel päeval saime toimiva mängu veebikeskkonda üles laadida. See hetk, mil sai ise toimivat lahendust testida nagu lõppkasutaja, andis tohutu rahulolutunde. Sinna oli pandud lugematu arv tunde, milles oli nii frustratsiooni, rõõmu kui ka ehedat kirge.
 Praktika jooksul õppisin kolme olulist asja:
 
