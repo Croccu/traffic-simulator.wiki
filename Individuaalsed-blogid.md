@@ -180,7 +180,7 @@ Käes nädala viimane päev, aeg on läinud väga kiiresti. Hommikul vaatasin ki
 
 Esmaspäevaseks plaaniks on mõni suurem liiklus valmis saada ja vaadata, kuidas kõik korraga tööle hakkab.
 
-# Esimene nädal
+# Teine nädal
 
 ## **16. juuni**
 
