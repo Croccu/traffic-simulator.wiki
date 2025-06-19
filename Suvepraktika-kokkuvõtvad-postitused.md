@@ -27,3 +27,17 @@ Kolm mõtet/tarkust mis suvepraktikast kaasa võtan:
 1. Mängu teha on raske
 2. Mängu tegemeine võtab palju aega
 3. Vigu tekib palju ja nende parandamine võtab palju aega.
+
+## Marcus
+
+Kui peaksin kogu suvepraktika kirjeldama ühe sõnaga, oleks see Ameerika mäed. Esimene päev arenduses tundus nagu oleksin visatud tundmatusse vette, kõik oli uus ja võõras. Kasutatavad tehnoloogiad polnud tuttavad, tuli palju katsetada, eksida ja uuesti proovida. See protsess kordus mitmeid kordi, aga just läbi nende eksimuste hakkasin samm-sammult arenema ja rohkem asjadest aru saama.
+Kõige olulisem sündmus kogu suvepraktika jooksul oli minu jaoks hetk, kui suvepraktika eelviimasel päeval saime toimiva mängu veebikeskkonda üles laadida. See hetk, mil sai ise toimivat lahendust testida nagu lõppkasutaja, andis tohutu rahulolutunde. Sinna oli pandud lugematu arv tunde, milles oli nii frustratsiooni, rõõmu kui ka ehedat kirge.
+Praktika jooksul õppisin kolme olulist asja:
+
+**Tulemus tuleb läbi katsetamise ja järjepidevuse** - vahel tuleb lihtsalt proovida ja eksida, enne kui jõuad õigete lahendusteni.
+
+**Värske pilguga naasmine aitab** - kui oled millegagi pikalt jännis, aitab kõige paremini väike paus ja hiljem uuesti proovimine. Sageli on lahendus lihtsam, kui esmapilgul tundub.
+
+**Ajaplaneerimine** - kuigi alguses tundub, et "aega on küll", jõuab viimasel hetkel kohale arusaam, et iga päev ja tund loeb. Töö tuleks võimalikult vara struktureerida, et lõpus ei jääks kõike viimasele minutile.
+
+Suvepraktika oli intensiivne, õpetlik ja emotsioonidest tulvil kogemus, mis andis mulle palju enesekindlust ja kinnitust, et arenduses ei pea kartma eksida, sest läbi selle me saamegi paremaks!
