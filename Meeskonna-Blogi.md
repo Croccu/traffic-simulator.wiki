@@ -1,14 +1,14 @@
-Arendusperioodi meeskonna blogi 09.06-20-06
+# Arendusperioodi meeskonna blogi 09.06-20-06
 
-**9. juuni**
+### **9. juuni**
 
 Esimese arenduspäeva hommikul toimus sissejuhatav loeng, kus anti ülevaade projektist ning sellest, mis meid ees ootab. Seejärel tutvustati meile Scrum-meetodit, mille järgi hakkame edaspidi sprintide jooksul arendust läbi viima. Päeva eesmärgiks seadsime tutvuda Unity võimalustega 2D vaates teede (roads) loomiseks ja kuvamiseks, et järgmistel päevadel saaksime sellega sisulisemalt edasi tegeleda. Uurisime erinevaid tehnilisi lahendusi ja võrdlesime, kas luua teid käsitsi või kasutada dünaamilisemat lähenemist, näiteks Unity spline-süsteemi või Bezier-kõveraid. Arutelude käigus otsustasime proovida spline-põhist lähenemist, kuna see võimaldaks paindlikumalt luua erineva keerukuse ja kujuga teid. Üks meeskonnaliige leidis internetist sobiva Bezier-põhise lahenduse, mida plaanime järgmistel päevadel edasi uurida ja katsetada. Suhtlust kliendiga täna ei toimunud, kuna tegemist oli sissejuhatava päevaga. Meeskonnatöö sujus hästi, kõik said oma arvamust avaldada ning arutelu käigus jõudsime ühiste tehniliste valikuteni. Rollijaotus on hetkel pigem paindlik ja spontaanne, otseseid rolle me ei jälgi, vaid igaüks tegeleb kokkulepitud ülesannetega. Kuigi töötempo ja rutiin alles kujunevad, oli meeskonna algus positiivne ja suunatud selgele eesmärgile: luua töötav produkt.
 
-**10. juuni** 
+### **10. juuni** 
 
 Hommik algas taas varakult. Esmalt kohale jõudes vaatasime korra kriitilise pilguga enda eelmise päeva blogid üle ning seejärel tegime standup meetingu. Kindlat plaani ei osanud küll paika panna, kui kaugele me omadega jõuame, aga seadsime mõned eesmärgid mida sooviks võimalikult kaugele valmis saada. Kindlasti tahtsime lõpuks spline-süsteemi enda projekti alla seada, et saaks hakata leveleid looma. See tekitas veidi raskuseid, et kõik ilusti tööle saada, aga see õnnestus. Sellele lisaks oli vaja teele uus materjal külge saada, vanal olid koledad jooned juures, aga see nõudis omakorda photoshopi kasutust, millega meil kellelgi kogemust ei ole. Alustasime ka mängu lehtede valmistamisega, esimeseks ülesandeks sai luua visuaalne nupu disain. See sai valmis ja nüüd on võimalik vaateid edasi luua. Taaskord tuli takistuseks photoshopi kasutus. Veel tahtsime näha, kuidas uue joonistatud waypoint süsteemiga autod sõitma hakkavad ja kuidas nad reegleid järgivad. Samuti hakkasime testima, kuidas ja millist andmebaasi projektiga siduda. Valikuid on palju, aga mõned ideed juba on. Algselt otsustasime ristmikud ka splinedega teha, aga mingi hetk võtsime koos vastu otsuse, et teeme need ikkagi valmis assetitega ja splinedega joonistame ainult teed juurde. Suhtlust kliendiga täna veel endiselt ei toimunud, sest on veel kõvasti nokitseda, enne kui midagi näidata on, kuid homme peaks ikkagi kliendiga ühendust võtma ja uurima, millal talle üldse sobiks kokku saada. Rollijaotus on endiselt paindlik. Lõpetame iseseisvalt eelmisest päevast pooleli jäänud funktsiooni või võtame jooksvalt uue, mis järgmisena oluline tundub. Meeskonnatöö on hea, arutelu ja ideed, kuidas midagi võiks teha ja jagame omavahel ideid, kuidas midagi äkki paremini saaks teha ning enesetunne on endiselt positiivne.
 
-**11.juuni**
+### **11.juuni**
 
 Kolmas arenduspäev keskendus eelkõige projekti põhifunktsionaalsuste edasiarendamisele. Töö jagunes mitmeks suunaks: tegeleti kasutajaliidese loomisega, andmebaasi ühendamisega, autode liikumisloogika täiustamisega ning teede süsteemi parandamisega.
 
@@ -21,7 +21,7 @@ Teede süsteemi arendamisel lahendati mitmeid visuaalseid ja tehnilisi probleeme
 Päeva lõpus tekkisid suuremad raskused GitHubi versioonihaldusega. Projektis kasvanud failide arv ja paralleelselt tehtud muudatused tõid kaasa konflikte, eriti .meta failidega. Mitmel juhul tuli osa tööst tagasi kerida ning projekt stabiilsele versioonile taastada. See näitas, kui oluline on hoolikas failihaldus ja koordineeritud töö harude vahel.
 Kokkuvõttes oli päev küll tehniliselt pingeline, kuid edasiviiv. Järgmiseks eesmärgiks on panna kokku töötav Tutorial tase, kus kõik senised funktsioonid – alates navigeerimisest kuni UI ja andmebaasini – oleksid integreeritud ja toimivad ühtse tervikuna.
 
-**12 juuni**
+### **12 juuni**
 
 Tänane päev algas ootamatu olukorraga, kui projekti põhiharu sisu kustus kogemata. Selle taastamine nõudis veidi aega ja tähelepanu, kuid probleem sai lahendatud ning tööga sai kiiresti edasi liikuda. Seejärel keskenduti stseenide vahelise liikumise loogika loomisele, mille tulemusel saab nüüd igast stseenist liikuda tagasi eelmisesse, näiteks „tagasi“ nupu abil. Lisaks loodi algeline profiilivaade, kus kuvatakse sisse logitud kasutaja põhiandmed – kasutajanimi, e-posti aadress ning konto loomise kuupäev.
 
@@ -30,7 +30,7 @@ Samal ajal jätkati waypointide süsteemi arendamist ja testimist. Uus lähenemi
 
 Homme on plaanis kohtumine kliendiga, mille eesmärk on saada tagasisidet seni tehtule. Samal ajal jätkub töö profiilivaate täiendamise, waypointide katsetamise ja uute mängutasemete arendamisega. Meeskond liigub edasi kindlas suunas ja tööprotsessid muutuvad iga päevaga sujuvamaks.
 
-**13 juuni**
+### **13 juuni**
 
 Käes on reede ja esimene nädal suveprakitat hakkavki lõpule jõudma. Tänane päev algas meeskonna koosolekuga, kus arutati läbi, mida täna saavutada loodame. Tänased ülesanded jagati kõigi vahel ära ja siis algaski juba töö nende kallal. Waypointidega jõuti täna nii kaugele, et need peaksid nüüd olema lõplikult valmis, nüüd on võimalik teha sirgeid waypointe kahe punktiste splinedega ja kurve rohkemate punktidega. Samuti on waypointidel küljes nodesid, mis muudavad ühendamise visuaalselt paremaks. Veel tehti juurde palju uusi asseteid nagu näiteks autod ja mõned teejupid, nüüd saab juba erinevaid autosid panna meie mängus sõitma. Lisaks nendele asjadele loodi ka autodele despawner, mis kustutab auto oma teekonna lõpppunkti jõudmise järel ära. 
 
@@ -38,7 +38,7 @@ Lisaks projekti kallal töötamisele toimus täna ka kliendiga kohtumine, kus es
 
 Järgmisel nädalal jätkub töö testtaseme loomisega ja tuleb luua mängu ka valgusfoorid ja neid juhtiv süsteem, mis tundub praegu olema üsna keeruline ülesanne. Samuti peab hakkama mõtlema mängu skoori süsteemi peale ja kuidas seda luua. Hetkel tundub aga, et projekt on omadega graafikus ja järgmise nädala lõpus ei pea tühjade kätega kaitsmisele minema.
 
-**16 juuni**
+### **16 juuni**
 
 Arenduse teise nädala esimene päev algas meil ühise aruteluga, kus vaatasime üle seni tehtud töö ning kaardistasime eesmärgid, mis on arvestades reedest lõppesitlust veel realistlikult saavutatavad. Kuna arendusperioodi on jäänud vaid neli päeva, otsustasime esialgsest ülesannete nimekirjast eemaldada vähem olulised ja ajamahukad funktsioonid ning keskendusime neile, mis on vajalikud vähemalt esmase mängitava mängukogemuse loomiseks. Tänaseks eesmärgiks püstitasime luua töötav tutorial tase, mis saaks edaspidi olla aluseks vähemalt ühe mängitava mängutaseme esitamiseks, koos võimalusega lisada ristmikele liiklusmärke ja valgusfoore.
 
@@ -46,7 +46,7 @@ Töö kulges sujuvalt ning päeva lõpuks suutsime püstitatud eesmärgi suurema
 
 Märkasime, et võrreldes arenduse algusega oleme muutunud organiseeritumaks, suudame paremini planeerida, vältida ajaraiskamist ning hinnata realistlikult, kui palju ühe päevaga jõuab ära teha. Homme plaanime alustada suurema taseme arendamisega, mis tugineb täna loodud tutorial taseme vundamendile.
 
-**17 juuni**
+### **17 juuni**
 
 Teisel nädalal liigub aeg veel kiiremini, ainult mõned päevad jäänud. Toimus igahommikune koosolek. Suures plaanis jäi eesmärgiks eilsete toimetustega edasi tegelemine. Eilse päeva lõpus otsustasime teha muudatusi teede laiuses, mis tähendas, et kõik valmis seatud tasemed tuli uuesti kohandada, et kõik visuaalselt ja funktsionaalselt kokku sobiks. Kui sellega sai ühele poole, asusime uue taseme loomise kallale. Oli veidi nikerdamist, aga tase sai valmis ja meeskond jäi ühiselt rahule. Mitmed meist tegelesid täna waypoint’ide süsteemiga. Proovisime teha seda “automaatsemaks”, et kogu waypoint’ide süsteemi oleks lihtsam teedele paigutada ja muudaks selle protsessi palju kiiremaks. See vajab endiselt aega, et sõidukite liikumine oleks sujuv ja realistlik, aga läheb päev-päevalt aina paremaks. Samal ajal jätkus töö liiklusmärkide ja fooride loogika kallal. Samuti jätkasime tööd erinevate vajalike lehekülgede ja nende loogikaga, et saaks kasutajad luua ja salvestada ning paroolid räsitud. Nendega koos ka level selector view, et kasutajal oleks mugav loodud tasemete vahel navigeerida. Hetkel on meil kolm taset, aga ilmselt lisandub homme üks juurde. Proovisime ka seniks valmis saadud buildi interneti üles panna, kuid seal tekkis probleeme CORS-iga.
 
@@ -56,7 +56,7 @@ Vaatamata probleemidele on endiselt positiivne meeleolu ning tiimis toimus aktii
 
 Homme on plaanis waypointidega jätkata, pooleliolevad tasemed ära mappida ning kui aega jääb, alustada ka punktisüsteemi loogika kavandamisega. Mõned ideed meil juba on, mida seal ära kasutada. Samuti peaks homme kliendiga veel ühendust võtma, et näidata enda edusamme ja praegust seisu, kuidas autod liiguvad ja loogikat jälgivad. 
 
-**18 juuni**
+### **18 juuni**
 
 Eelviimane arendus päev ja meeskond oli hommikul päris väsinud. See õnneks muutus, kui saime tööle uue waypointide loogika, mis tegi waypointide lisamise inimlikumaks. Lõbu ei kestnud kaua, sest nagu tavaks on, ühe probleemi lahendus tekitab 2 juurde. 
 Uus waypointide süsteem pani mõned autod külg ees või tagurpidi sõitma. Lisaks autod hakkasid üksteisest läbi sõitma. Seda parandame siiani.
@@ -65,7 +65,7 @@ Peale lõunat tegime stand-upi. Rääkisime, mida meil veel juurde lisada või t
 
 Homme on kindel plaan tegeleda kliendi tagasiside dokumendiga, aga muidu vaatame jooksvalt.
 
-**19 juuni**
+### **19 juuni**
 
 Mänguarenduse viimane päev kulges täna hoogsalt ja sihipäraselt – iga tiimiliige keskendus oma ala viimaste lihvide tegemisele. Täiendasime levelivaliku ja instruktsioonivaateid, lisasime õpetava video, korrigeerisime UI nupuloogikaid ning veendusime, et kõik stseenid töötaksid tervikuna loogiliselt. Arenduses said valmis vähemalt kolm täismahus taset, millele loodi töökorras waypointid, kujundused ja liiklusmärkidega interaktiivne liiklusloogika. Erilist tähelepanu pöörasime sellele, et autod reageeriksid õigesti nii stoppmärkidele, fooridele kui ka eesolevatele autodele, vältides nende otsasõitu. Samal ajal käis ka pidev süsteemi testimine ja väiksemate UI paranduste tegemine. Lahendasime käsitsi keeruka Git merge-konflikti ning tõstsime kõik vajalikud failid tagasi peaharusse. Kuigi aja- ja närvikulu oli suur, suutsime lõpuks mängu viia usaldusväärselt töötava seisuni. Homme ootab ees esitluspäev ja lõplik build on valmis üles laadimiseks.
 
