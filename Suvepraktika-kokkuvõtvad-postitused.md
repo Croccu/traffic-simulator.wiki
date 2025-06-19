@@ -1,4 +1,4 @@
-##Rico
+## Rico
 
 Meie projekti praktiline osa algas tegelikult juba Aprilli kuus. Kui teised veel lõpetasid antud projekti dokumentatsiooni, siis alustasin mina juba __Unity Engine__'i iseseisva õppimise ning vaikselt projektiga eksperimenteerimisega. Kuna tegelikult polnud me keegi füüsiiliselt mänguarendusega kokkupuutunud, tundus too hetk eesolev projekt mitte väga paljulubav. Eks olime uurinud juba kuidas ja mida, kuid esimesed koodiread ei tahtnud üldse kergelt tulla. Ise ilma kiirustamata oli mõnus alustada ning asju testida.
 
@@ -11,7 +11,7 @@ Personaalseks suurimaks saavutuseks pean ikkagi seda et suur osa skriptidest on 
 2) Tuleb tunda hetk millal ise produktiga rahul oled. Alati on midagi veel lisada ja parandada, kuid seda ei saa lõputult teha.
 3) Lahendamatu probleemi korral tuleb teinekord astuda samm eemale, teha midagi muud. Natukene puhata ja pärast tuleb värske peaga lahendus palju hõlpsamini
 
-##Karl
+## Karl
 
 Üldiselt oli kõige olulisem sündmus ikka see hetk, kui laadisime veebi üles viimase versiooni oma mängust ja saime seda läbi proovida. Individuaalselt pean aga enda suurimaks saavutuseks waypointide süsteemi loomist, mis lõpuks ikkagi kõige paremini töötas meie mängu vajaduste jaoks. Oluline oli see sellel põhjusel, et võttis väga kaua aega ja katsetamist. Samuti õpetas see korralikult infot otsima, antud olukorras siis unity ja c# loogika kohta. 
 
@@ -19,7 +19,7 @@ Kokkuvõttes oli minu jaoks suvepraktika väga õpetlik ja tegelikult äge kogem
 
 Vahepeal oli kindlasti ka komistuskivisid ja tundus nagu see mäng ei saakski kunagi valmis. Enamjaolt oli probleeme GitHubi laadimisega, millele ka lõpuks olukorra sunnil head lahendused leidsime. Lõppude lõpuks aga tegid kõik tiimis väga tublilt tööd, kõik suuremad vead said lõpuks lahendatud ja mäng on hetkel täiesti mängitav (vähemalt osad tasemed).
 
-Rene
+## Rene
 
 Mulle oli kõige olulisem sündmus see, kui saime mängu üles laetud sellisel kujul, et minu tehtud level töötas. See oli meeldejääv, sest siis oli näha tehtud töö tulemust.
 
