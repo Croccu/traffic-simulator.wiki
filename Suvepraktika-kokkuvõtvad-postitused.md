@@ -1,3 +1,16 @@
+Rico
+
+Meie projekti praktiline osa algas tegelikult juba Aprilli kuus. Kui teised veel lõpetasid antud projekti dokumentatsiooni, siis alustasin mina juba __Unity Engine__'i iseseisva õppimise ning vaikselt projektiga eksperimenteerimisega. Kuna tegelikult polnud me keegi füüsiiliselt mänguarendusega kokkupuutunud, tundus too hetk eesolev projekt mitte väga paljulubav. Eks olime uurinud juba kuidas ja mida, kuid esimesed koodiread ei tahtnud üldse kergelt tulla. Ise ilma kiirustamata oli mõnus alustada ning asju testida.
+
+Umbes Mai viimasel nädalal tegime ka teistele ära projekti __setup__'i ning kuna nemadki olid iseseisvalt võtnud ette Unity õppimise, siis oli meil kõigil üsna selge siht silme ees. Juba alguses saime aru et selle tegemine ei ole nagu muude programmide/rakenduste tegemine. Palju rohkem erisusi, reegleid, keerukam __interface__ jne.
+Projekti sprindi käigus tegime ka ohtralt vigu, alustades versioonikontrolli eripäradest Unity'ga, kui ka loogika ning muid vigu. Tänu sellele oleme antud ajaga saanud juba oluliselt teadlikumaks kogu mänguarenduse maailmast ning edaspidi ei vingu me vist keegi mängu tillukeste __bug__'ide üle. Valisime võibolla esimeseks mänguks natukene keeruka konseptsiooni kuid neljapäeva õhtuks mängu üles pannes oli tunne hea. Olime ületanud ennast ning saanud valmis mänguga mille üle võib vast täitsa uhke olla (esimese katse kohta).
+
+Personaalseks suurimaks saavutuseks pean ikkagi seda et suur osa skriptidest on ise loodud ning kogu keerukas kompott lõppude lõpuks käima saadud. Kolm kõige suuremat õppetundi vast need et: 
+
+1) Kõik ei saagi koguaeg perfektne olla
+2) Tuleb tunda hetk millal ise produktiga rahul oled. Alati on midagi veel lisada ja parandada, kuid seda ei saa lõputult teha.
+3) Lahendamatu probleemi korral tuleb teinekord astuda samm eemale, teha midagi muud. Natukene puhata ja pärast tuleb värske peaga lahendus palju hõlpsamini
+
 Karl
 
 Üldiselt oli kõige olulisem sündmus ikka see hetk, kui laadisime veebi üles viimase versiooni oma mängust ja saime seda läbi proovida. Individuaalselt pean aga enda suurimaks saavutuseks waypointide süsteemi loomist, mis lõpuks ikkagi kõige paremini töötas meie mängu vajaduste jaoks. Oluline oli see sellel põhjusel, et võttis väga kaua aega ja katsetamist. Samuti õpetas see korralikult infot otsima, antud olukorras siis unity ja c# loogika kohta. 
