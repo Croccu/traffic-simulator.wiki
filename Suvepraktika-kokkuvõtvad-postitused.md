@@ -5,3 +5,12 @@ Karl
 Kokkuvõttes oli minu jaoks suvepraktika väga õpetlik ja tegelikult äge kogemus, sest polnud kedagi, kes ütleks, mida või kuidas peab tegema ja sai oma meeskonnaga oma asja ajada. Samuti pidi kõik probleemid omal jõul lahendatud saama, mis oligi ilmselt selle perioode kõige õpetlikum osa. Üks valusamaid õppetunde oli ilmselt see, et vahepeal hakati waypointe ümber leiutama, millega lõpuks valmis ei saadudki. Selle peale kulus väga palju aega, mille arvelt jäi nii mõnigi asi nagu näiteks edetabel tegemata.
 
 Vahepeal oli kindlasti ka komistuskivisid ja tundus nagu see mäng ei saakski kunagi valmis. Enamjaolt oli probleeme GitHubi laadimisega, millele ka lõpuks olukorra sunnil head lahendused leidsime. Lõppude lõpuks aga tegid kõik tiimis väga tublilt tööd ja mäng on hetkel täiesti mängitav (vähemalt osad tasemed).
+
+Rene
+
+Mulle oli kõige olulisem sündmus see, kui saime mängu üles laetud sellisel kujul, et minu tehtud level töötas. See oli meeldejääv, sest siis oli näha tehtud töö tulemust.
+
+Kolm mõtet/tarkust mis suvepraktikast kaasa võtan:
+1. Mängu teha on raske
+2. Mängu tegemeine võtab palju aega
+3. Vigu tekib palju ja nende parandamine võtab palju aega.
