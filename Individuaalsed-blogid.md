@@ -272,9 +272,16 @@ Olen jõudnud arusaamale et ei saa fokusseerida sellele Mustamäe tasemele, kuna
 
 Täna alustasin päevaga sellega, et täiendasin levelivaliku vaadet, lisades sinna ühe leveli detailsema vaate, ning viisin lõpuni instruktsioonivaate koos videoga, mis näitab mängu läbimängimist, et kasutaja saaks enne mängu alustamist aru, mis teda ees ootab, see osa tundus eriti oluline, et vältida segadust ja toetada mängust arusaamist, päeva teises pooles vaatasin süsteemselt üle kõikide vaadete nupuvajutused, kontrollisin, et kõik vajalikud seaded ja vood toimiksid loogiliselt ja sujuvalt, ning lõpuks sai kogu mäng sellisesse seisu, et võib lugeda selle valmisolekuks, tundsin korraga nii kergendust kui ka rahulolu, et üks pikk ja tehniliselt mitmetahuline protsess on jõudnud lõpuni, ning sain kinnitust, kui oluline on lõppfaasis süsteemne ja terviklik ülevaatus, sest alles siis hakkavad mõned pisidetailid ja katkised seosed silma, õppisin, et isegi kui tehniline arendus on valmis, siis kasutajakogemus kujuneb alles siis, kui kõik vaated ja interaktsioonid töötavad tervikuna, ja see nõuab kannatlikkust, tähelepanelikkust, ning harjumust testida oma tööd nagu oleksin ise lõppkasutaja.
 
+**Karl 19. juuni**
+
+Viimane praktikumi tööpäev ongi läbi ja võib uhkusega öelda, et mäng töötab (enam-vähem). Täna tegin otsast peale kahele levelile oma kunagiste waypointidega rajad, sest uusi ei saanud tiimikaaslane lõpuks ikkagi korrektselt tööle ja minu omad olid kõige lähimal töötamisele. Sain need waypointid ilusti tööle ning meil on hetkel kolm taset, mis peaksid täienisti töötama. Lisaks waypointide lisamisele tegin paarile tasemele ka kujunduse ja parandasin paar nuppu erinevates stseenides ära. Üldiselt läks tänane päev väga kiirelt, sest teha oli tohutult palju, kuid enamus sellest sai tehtud õnneks ja mäng on nüüd mängitav.
+
+Peamine asi, mida võis viimasest paarist päevast õppida on see, et viimasel minutil ei tasu oma projekti enam ümber leiutada. Eriti kui olemasolev juba töötab
+
+Homme ongi juba kaitsmine, nii et tuleb loota, et mäng ka homme hommikul samamoodi töötab nagu täna.
+
 **Rene 19. juuni**
 
 Täna tegelesin peamiselt sellega, et saada valmis lõpp produkt, mida saaks veebi üles laadida ja homme kaitsmistel näidata. Selle jaoks oli vaja lisada levelitele kaunistavaid elemente nt: puid, põõsaid, maju, parklaid jne. Kui see sai tehtud ja mäng oli üles laaditud oli vaja hakata erinevaid tõrkeid lahendama, mis tekkisid, kui mängu veebi üles laadisin. Pärast seda tegelesin auto spawneri parandamisega. Kui see tehtud, hakkasin jälle väikesed parandusi tegema erinevatele stseenidele. 
 
 Homme on kaitsmine.
-
