@@ -41,3 +41,14 @@ Praktika jooksul õppisin kolme olulist asja:
 **Ajaplaneerimine** - kuigi alguses tundub, et "aega on küll", jõuab viimasel hetkel kohale arusaam, et iga päev ja tund loeb. Töö tuleks võimalikult vara struktureerida, et lõpus ei jääks kõike viimasele minutile.
 
 Suvepraktika oli intensiivne, õpetlik ja emotsioonidest tulvil kogemus, mis andis mulle palju enesekindlust ja kinnitust, et arenduses ei pea kartma eksida, sest läbi selle me saamegi paremaks!
+
+## Jan
+
+Olulisi sündmusi oli mitmeid, neist kõige tähtsam muidugi oli see, kui viimane versioon veebi läks, aga kõige parem tunne suvepraktika vältel oli teise nädala kolmapäeval, kui kõik jooksis sujuvalt ja oli esimest korda tunne, et asi hakkab lõpuks ilmet võtma. Muidugi on hea tunne, kui kogu projekt läheb veebi üles, aga kolmapäeva lõpp oli rohkem rahuldust pakkuv. Juba sellepärast, et enne seda esines pidevalt väga tüütuid ja tihti ebaselgeid probleeme, mis ka hea vaimse meelestatuse juures tõmbasid veidi motivatsiooni ja huvi alla. Pigem tegi olukorra raskeks see, et kuigi veidi unityga praktikumis ka kokku puutunud, siis tegelikult oli kõik ikkagi võõras. Kuna enne mängu loomisega kogemust polnud, siis tuli kõike jooksvalt õppida katse-eksitus meetodi teel. Kokkuvõttes oli see väge lahe ja õpetlik kogemus. Kuidas meeskonnaga koos sõbraks jääda ja koostöös midagi huvitavat valmis saada. Veidi ka nii-öelda harjutus, milline võiks erialane töö välja näha, sest selliseid pikkasid päevasid kindla projekti kallal töötamisega varem polnud.
+
+
+1. ühine meelestatus meeskonnas ja selge suhtlus on väga oluline, et õhkkond oleks meeldiv ja vajalikud taskid saaksid kõik ilusti tehtud. 
+
+2. üleüldine githubi kasutamine ja oskus seda meeskonnana ühiselt kasutada. Koos unityga oli seal väga kerge omavahel conflicte tekitada, sest failid mida kõik kasutavad korraga on pidevas muutuses ja neid on kerge üle salvestada.
+
+3. kolmandana võib need kokku siduda, aga mängu teha, kui eelnevad kogemused puuduvad on väga raske. Oli ka võibolla veidi vale lähenemine. Oleks pidanud alguses väga kerge versiooni looma ja siis asju juurde mõtlema, kui aega üle, mitte suur plaan paika panna ja siis scrappima hakata.
