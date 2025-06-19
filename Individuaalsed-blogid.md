@@ -264,6 +264,7 @@ Homseks plaaniks on vaadata üle kogu projekti vaated, need ära ühendada kui v
 Täna nägin vaeva ning murdsin ohtralt pead jälle CarControlleriga. Päeva lõpuks oli kasvanud umbes 230 realisest, üsnagi tagasihoidlikust ning lõdvade reeglitega koodist saanud umbes 600 realine ülimalt keerukas Controller. kuna Mustamäe kaart mille peal seda kõige rohkem testisin, omab mitmes kohas mitmerealisi teid, ei töötanud see CarController seal üldse hästi. 
 Otsustasin lisada _spatial proximity_'t kasutava loogika mis lubab autodel vahetada iseseisvalt radu. See aga on loonud hunniku uusi probleeme, kus autod jäävad suvaliselt seisma, ei reageeri enam teistele autodele jms. 
 Lisasin ka uue Editor tooli, mis lubab kõiki autoga seotud settinguid _reset_'ida. See tegi lihtsamaks autode kontrollimise ning kindlate väärtuste ühisel muutmisel. 
+
 Tegelesin antud koodiga kuni hiliste öötundideni välja ning vahetult enne 03.00 panin arvuti kinni. Homme vaja veel seda poleerida ning viimased _bug_'id vaja ära parandada.
 Olen jõudnud arusaamale et ei saa fokusseerida sellele Mustamäe tasemele, kuna antud tase nii keeruline, et seal alati midagi valesti. Homme võtan mõne teise lihtsama taseme ning katsetan sellega.
 
