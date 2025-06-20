@@ -77,17 +77,19 @@ Jagaksime ülesanded selgemalt, et vältida topelttööd ning hiljem versiooniha
 
 ## Kolm peamist positiivselt mõjutanud tegurit
 
-Motiveeritud meeskond – kõigil oli selge soov projekt lõpuni viia.
-Funktsioneeriv mänguloogika ja visuaalne tulemus – lõime töötava prototüübi, mis on päriselt mängitav.
-Kliendi konstruktiivne tagasiside – suunas meid õigete otsusteni ja aitas hoida fookust.
+**Motiveeritud meeskond** – kõigil oli selge soov projekt lõpuni viia.
+
+**Funktsioneeriv mänguloogika ja visuaalne tulemus** – lõime töötava prototüübi, mis on päriselt mängitav.
+
+**Kliendi konstruktiivne tagasiside** – suunas meid õigete otsusteni ja aitas hoida fookust.
 
 ## Kolm peamist negatiivselt mõjutanud tegurit
 
 **Alguses nõrk ajaplaneerimine** – alahindasime mõne tehnilise ülesande keerukust ja ajakulu. Lisaks kaotasime palju aega topelttöö peale.
 
-**Rollide hajumine ja koordineerimisraskused** – mõned ülesanded jäid vahepeal "õhku".
+**Github ja Unity workflow** – Mõjutas negatiivselt töövoogu, pidime taske pooleli jätma ja leidma lahenduse, et töövoog taastada
 
-**Tehnilised takistused simulatsioonis** – Bezier-teede ja liiklusloogika ühendamine oli keerukam kui eeldatud.
+**Tehnilised takistused simulatsiooni loogikas** – autode liikumisloogika oli väga "buge" täis, mis vajas pidevat parandust.
 
 ## Soovitused järgmise aasta tudengitele
 
