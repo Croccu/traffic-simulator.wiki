@@ -83,19 +83,26 @@ Kliendi konstruktiivne tagasiside – suunas meid õigete otsusteni ja aitas hoi
 
 ## Kolm peamist negatiivselt mõjutanud tegurit
 
-Alguses nõrk ajaplaneerimine – alahindasime mõne tehnilise ülesande keerukust ja ajakulu. Lisaks kaotasime palju aega topelttöö peale.
-Rollide hajumine ja koordineerimisraskused – mõned ülesanded jäid vahepeal "õhku".
-Tehnilised takistused simulatsioonis – Bezier-teede ja liiklusloogika ühendamine oli keerukam kui eeldatud.
+**Alguses nõrk ajaplaneerimine** – alahindasime mõne tehnilise ülesande keerukust ja ajakulu. Lisaks kaotasime palju aega topelttöö peale.
+
+**Rollide hajumine ja koordineerimisraskused** – mõned ülesanded jäid vahepeal "õhku".
+
+**Tehnilised takistused simulatsioonis** – Bezier-teede ja liiklusloogika ühendamine oli keerukam kui eeldatud.
 
 ## Soovitused järgmise aasta tudengitele
 
-Alustage võimalikult vara - isegi kui kõik ei ole selge, mõelge ette, kuidas mis töötada võiks ja tehke esimene versioon valmis.
-Jagage rollid ja hoidke neid nähtaval - kasutage Trellot, Google Sheetsi vms.
-Suhelge kliendiga regulaarselt  -  ärge oodake "täiuslikku hetke", näidake kasvõi poolikut lahendust.
-Testige varakult päris kasutajatega - õpilaste tagasiside on väärtuslik.
-Hoidke versioonihaldus korras - tehke selged kokkulepped, kuidas GitHubi kasutada (väga oluline!).
+**Alustage võimalikult vara** - isegi kui kõik ei ole selge, mõelge ette, kuidas mis töötada võiks ja tehke esimene versioon valmis.
+
+**Jagage rollid ja hoidke neid nähtaval** - kasutage Trellot, Google Sheetsi vms.
+
+**Suhelge kliendiga regulaarselt**  -  ärge oodake "täiuslikku hetke", näidake kasvõi poolikut lahendust.
+
+**Testige varakult päris kasutajatega** - Tagasiside on väärtuslik.
+
+**Hoidke versioonihaldus korras** - tehke selged kokkulepped, kuidas GitHubi kasutada (väga oluline!).
 Puhake ka - mitte kõik ei pea valmis olema "viimasel ööl".
-Implementeerige asju vastavalt oskustele - Tuleb tunda ära kus on oskuste piir ning mitte ajada asja liiga keeruliseks. Samuti jagada ülesanded vastavalt oskustele.
+
+**Implementeerige asju vastavalt oskustele** - Tuleb tunda ära kus on oskuste piir ning mitte ajada asja liiga keeruliseks. Samuti jagada ülesanded vastavalt oskustele.
 
 --
 ## Hinnang meeskonnaliikmete tööpanusele
