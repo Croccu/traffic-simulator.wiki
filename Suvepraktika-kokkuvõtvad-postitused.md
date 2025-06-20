@@ -53,7 +53,7 @@ Olulisi sündmusi oli mitmeid, neist kõige tähtsam muidugi oli see, kui viiman
 
 3. kolmandana võib need kokku siduda, aga mängu teha, kui eelnevad kogemused puuduvad on väga raske. Oli ka võibolla veidi vale lähenemine. Oleks pidanud alguses väga kerge versiooni looma ja siis asju juurde mõtlema, kui aega üle, mitte suur plaan paika panna ja siis scrappima hakata.
 
-##Meeskonna kokkuvõttev postitus
+# **Meeskonna kokkuvõttev postitus**
 
 ## Kuidas kogu protsess toimus? Mis läks hästi ja mis mitte?
 
@@ -98,7 +98,8 @@ Puhake ka - mitte kõik ei pea valmis olema "viimasel ööl".
 Implementeerige asju vastavalt oskustele - Tuleb tunda ära kus on oskuste piir ning mitte ajada asja liiga keeruliseks. Samuti jagada ülesanded vastavalt oskustele.
 
 --
-## Hinnang meeskonnaliikmete tööpanusele
+## Hinnang meeskonnaliikmete tööpanusele:
+
 Rico - 20%
 Jan - 20%
 Marcus - 20%
