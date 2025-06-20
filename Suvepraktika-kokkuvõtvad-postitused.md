@@ -1,3 +1,6 @@
+Lõplik mängu link: https://renepruu.github.io/build13/
+
+
 ## Rico
 
 Meie projekti praktiline osa algas tegelikult juba Aprilli kuus. Kui teised veel lõpetasid antud projekti dokumentatsiooni, siis alustasin mina juba __Unity Engine__'i iseseisva õppimise ning vaikselt projektiga eksperimenteerimisega. Kuna tegelikult polnud me keegi füüsiiliselt mänguarendusega kokkupuutunud, tundus too hetk eesolev projekt mitte väga paljulubav. Eks olime uurinud juba kuidas ja mida, kuid esimesed koodiread ei tahtnud üldse kergelt tulla. Ise ilma kiirustamata oli mõnus alustada ning asju testida.
