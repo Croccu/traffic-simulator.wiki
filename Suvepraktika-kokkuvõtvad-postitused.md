@@ -75,19 +75,19 @@ Kasutaksime rohkem visuaalseid tööriistu nagu Miro või Trello, et jälgida ü
 Jagaksime ülesanded selgemalt, et vältida topelttööd ning hiljem versioonihalduse konflikte
 
 
-## Kolm peamist positiivselt mõjutanud tegurit:
+## Kolm peamist positiivselt mõjutanud tegurit
 
 Motiveeritud meeskond – kõigil oli selge soov projekt lõpuni viia.
 Funktsioneeriv mänguloogika ja visuaalne tulemus – lõime töötava prototüübi, mis on päriselt mängitav.
 Kliendi konstruktiivne tagasiside – suunas meid õigete otsusteni ja aitas hoida fookust.
 
-## Kolm peamist negatiivselt mõjutanud tegurit:
+## Kolm peamist negatiivselt mõjutanud tegurit
 
 Alguses nõrk ajaplaneerimine – alahindasime mõne tehnilise ülesande keerukust ja ajakulu. Lisaks kaotasime palju aega topelttöö peale.
 Rollide hajumine ja koordineerimisraskused – mõned ülesanded jäid vahepeal "õhku".
 Tehnilised takistused simulatsioonis – Bezier-teede ja liiklusloogika ühendamine oli keerukam kui eeldatud.
 
-## Soovitused järgmise aasta tudengitele:
+## Soovitused järgmise aasta tudengitele
 
 Alustage võimalikult vara - isegi kui kõik ei ole selge, mõelge ette, kuidas mis töötada võiks ja tehke esimene versioon valmis.
 Jagage rollid ja hoidke neid nähtaval - kasutage Trellot, Google Sheetsi vms.
@@ -98,7 +98,7 @@ Puhake ka - mitte kõik ei pea valmis olema "viimasel ööl".
 Implementeerige asju vastavalt oskustele - Tuleb tunda ära kus on oskuste piir ning mitte ajada asja liiga keeruliseks. Samuti jagada ülesanded vastavalt oskustele.
 
 --
-## Hinnang meeskonnaliikmete tööpanusele:
+## Hinnang meeskonnaliikmete tööpanusele
 
 Rico - 20%
 Jan - 20%
