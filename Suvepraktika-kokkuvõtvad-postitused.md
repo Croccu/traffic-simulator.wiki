@@ -52,3 +52,57 @@ Olulisi sündmusi oli mitmeid, neist kõige tähtsam muidugi oli see, kui viiman
 2. üleüldine githubi kasutamine ja oskus seda meeskonnana ühiselt kasutada. Koos unityga oli seal väga kerge omavahel conflicte tekitada, sest failid mida kõik kasutavad korraga on pidevas muutuses ja neid on kerge üle salvestada.
 
 3. kolmandana võib need kokku siduda, aga mängu teha, kui eelnevad kogemused puuduvad on väga raske. Oli ka võibolla veidi vale lähenemine. Oleks pidanud alguses väga kerge versiooni looma ja siis asju juurde mõtlema, kui aega üle, mitte suur plaan paika panna ja siis scrappima hakata.
+
+
+## Kuidas kogu protsess toimus? Mis läks hästi ja mis mitte?
+
+Projekt kulges üldjoontes edukalt. Üheks oluliseks õnnestumiseks oli hea meeskonnatöö, kõik olid valmis üksteist aitama ning vajadusel ka teisi rolliülesandeid toetama. Meil õnnestus lõpuks luua toimiv liiklussimulaatori mäng, millel oli selge eesmärk, mitmetasandiline loogika ja kasutajaliides, mis toetas mängitavust. Lisaks mänguloogikale suutsime edukalt ellu viia ka registreerimise ja sisselogimise süsteemi, mänguvaated ja navigeerimise.
+Tehniliselt oli suurimaks väljakutseks simulatsiooni ja mänguloogika arendamine, eriti seoses autode navigeerimisega, mis tõid kaasa palju silumist ja vigade otsimist. Samuti osutus keerukaks Unity ja GitHubi ühine kasutamine mitme arendajaga, esines konflikte, dubleeritud meta-faile ja muid integratsiooniprobleeme, mis aeg-ajalt segasid sujuvat töövoogu. Siiski suutsime takistused ületada ja kõik olulised süsteemid omavahel edukalt kokku siduda.
+
+## Kuidas õnnestus tööde jaotamine?
+
+Tööde jaotuses jäime kogu projekti vältel kindlaks põhimõttele, et kasutame paindlike meeskonnarolle, kus kõik on valmis täitma rolle, mis parasjagu vaja oli ning tuli ette ka, et mitu inimest töötasid samas rollis, Väga tihti tegeleti ka ühe asja kallal mitmekesi koos.
+
+## Kogemus kliendiga suhtlemisel
+
+Kogemus kliendiga oli huvitav ja arendav. Kliendi esmaseks sooviks oli, et looksime mängu, mis aitaks arendada süsteemset mõtlemist, kuid konkreetseid tehnilisi ega sisulisi nõudmisi ei esitatud. See tähendas, et meil oli vabad käed oma ideede ja visiooni elluviimiseks, mis andis loovuse mõttes palju ruumi. Samas oleks projekti algusfaasis olnud kasu natuke konkreetsematest ootustest või piiridest, et mõista paremini, mis suunas liikuda ja mis on prioriteedid. Kokkuvõttes oli kliendisuhtlus positiivne ja toetav, andis meile vabaduse katsetada.
+
+## Mida teeksime järgmisel korral teisiti?
+
+Planeeriksime tööjaotuse selgemalt ja fikseeriksime vahe-eesmärgid kindla aja tagant.
+Kasutaksime rohkem visuaalseid tööriistu nagu Miro või Trello, et jälgida ülesannete seisu aktiivsemalt ja hoides oma taskid korras.
+Jagaksime ülesanded selgemalt, et vältida topelttööd ning hiljem versioonihalduse konflikte
+
+
+## Kolm peamist positiivselt mõjutanud tegurit:
+
+Motiveeritud meeskond – kõigil oli selge soov projekt lõpuni viia.
+Funktsioneeriv mänguloogika ja visuaalne tulemus – lõime töötava prototüübi, mis on päriselt mängitav.
+Kliendi konstruktiivne tagasiside – suunas meid õigete otsusteni ja aitas hoida fookust.
+
+## Kolm peamist negatiivselt mõjutanud tegurit:
+
+Alguses nõrk ajaplaneerimine – alahindasime mõne tehnilise ülesande keerukust ja ajakulu. Lisaks kaotasime palju aega topelttöö peale.
+Rollide hajumine ja koordineerimisraskused – mõned ülesanded jäid vahepeal "õhku".
+Tehnilised takistused simulatsioonis – Bezier-teede ja liiklusloogika ühendamine oli keerukam kui eeldatud.
+
+## Soovitused järgmise aasta tudengitele:
+
+Alustage võimalikult vara - isegi kui kõik ei ole selge, mõelge ette, kuidas mis töötada võiks ja tehke esimene versioon valmis.
+Jagage rollid ja hoidke neid nähtaval - kasutage Trellot, Google Sheetsi vms.
+Suhelge kliendiga regulaarselt  -  ärge oodake "täiuslikku hetke", näidake kasvõi poolikut lahendust.
+Testige varakult päris kasutajatega - õpilaste tagasiside on väärtuslik.
+Hoidke versioonihaldus korras - tehke selged kokkulepped, kuidas GitHubi kasutada (väga oluline!).
+Puhake ka - mitte kõik ei pea valmis olema "viimasel ööl".
+Implementeerige asju vastavalt oskustele - Tuleb tunda ära kus on oskuste piir ning mitte ajada asja liiga keeruliseks. Samuti jagada ülesanded vastavalt oskustele.
+
+--
+## Hinnang meeskonnaliikmete tööpanusele
+Rico - 20%
+Jan - 20%
+Marcus - 20%
+Rene - 20%
+Karl - 20%
+
+Otsustasime ühiselt, et hindame meeskonnaliikmete panust võrdselt 20% kaupa, kuna kogu arendustöö toimus tihedas koostöös ja vastavalt paindlikele rollidele. Kuigi mõni meist võis ajaliselt rohkem panustada kui teine, tundsime, et ülesanded olid jaotatud tasakaalustatult ning kõik tegid oma osa nii, et keegi ei pidanud tundma, et ta kannab ebaõiglaselt suurt koormust. Igaüks meist andis oma panuse kas tehnilisse arendusse, disaini, testimisse või dokumentatsiooni. Meie meeskonnas valitses hea dünaamika ja vastastikune toetus, mis aitas tagada, et kõik tundsid end väärtuslikena ja kaasatuna. Lõppkokkuvõttes usume, et selline jaotus peegeldab kõige paremini meie koostöö vaimu ja tasakaalu kogu projekti vältel.
+
