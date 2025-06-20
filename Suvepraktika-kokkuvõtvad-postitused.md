@@ -53,6 +53,7 @@ Olulisi sündmusi oli mitmeid, neist kõige tähtsam muidugi oli see, kui viiman
 
 3. kolmandana võib need kokku siduda, aga mängu teha, kui eelnevad kogemused puuduvad on väga raske. Oli ka võibolla veidi vale lähenemine. Oleks pidanud alguses väga kerge versiooni looma ja siis asju juurde mõtlema, kui aega üle, mitte suur plaan paika panna ja siis scrappima hakata.
 
+##Meeskonna kokkuvõttev postitus
 
 ## Kuidas kogu protsess toimus? Mis läks hästi ja mis mitte?
 
