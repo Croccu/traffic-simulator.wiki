@@ -108,9 +108,13 @@ Puhake ka - mitte kõik ei pea valmis olema "viimasel ööl".
 ## Hinnang meeskonnaliikmete tööpanusele
 
 Rico - 20%
+
 Jan - 20%
+
 Marcus - 20%
+
 Rene - 20%
+
 Karl - 20%
 
 Otsustasime ühiselt, et hindame meeskonnaliikmete panust võrdselt 20% kaupa, kuna kogu arendustöö toimus tihedas koostöös ja vastavalt paindlikele rollidele. Kuigi mõni meist võis ajaliselt rohkem panustada kui teine, tundsime, et ülesanded olid jaotatud tasakaalustatult ning kõik tegid oma osa nii, et keegi ei pidanud tundma, et ta kannab ebaõiglaselt suurt koormust. Igaüks meist andis oma panuse kas tehnilisse arendusse, disaini, testimisse või dokumentatsiooni. Meie meeskonnas valitses hea dünaamika ja vastastikune toetus, mis aitas tagada, et kõik tundsid end väärtuslikena ja kaasatuna. Lõppkokkuvõttes usume, et selline jaotus peegeldab kõige paremini meie koostöö vaimu ja tasakaalu kogu projekti vältel.
